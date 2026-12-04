@@ -1,0 +1,36 @@
+{{ $cfg := site.Params.contact_form | default dict }}
+<form class="contact-form" method="post" action="{{ $cfg.action }}" data-contact-form
+  data-sending="{{ i18n "form_sending" }}"
+  data-success="{{ i18n "form_success" }}"
+  data-error="{{ i18n "form_error" }}">
+  {{ range $name, $value := $cfg.hidden }}
+    <input type="hidden" name="{{ $name }}" value="{{ $value }}">
+  {{ end }}
+  <input type="hidden" name="_subject" value="{{ i18n "form_subject" site.Title }}">
+  <input type="hidden" name="language" value="{{ site.Language.Locale }}">
+
+  {{/* Honeypot: hidden from people, filled by bots, discarded by the service. */}}
+  <div class="contact-form__hp" aria-hidden="true">
+    <label>Leave empty <input type="text" name="{{ $cfg.honeypot | default "_gotcha" }}" tabindex="-1" autocomplete="off"></label>
+  </div>
+
+  <div class="contact-form__row">
+    <label>
+      <span>{{ i18n "form_name" }}</span>
+      <input type="text" name="name" autocomplete="name" required maxlength="120">
+    </label>
+    <label>
+      <span>{{ i18n "form_email" }}</span>
+      <input type="email" name="email" autocomplete="email" required maxlength="200">
+    </label>
+  </div>
+  <label>
+    <span>{{ i18n "form_message" }}</span>
+    <textarea name="message" rows="5" required maxlength="5000"></textarea>
+  </label>
+  <div class="contact-form__footer">
+    <button class="btn" type="submit">{{ i18n "form_send" }}</button>
+    <p class="contact-form__status" role="status" aria-live="polite" data-form-status></p>
+  </div>
+  <p class="contact-form__privacy">{{ i18n "form_privacy_note" }} <a href="{{ (site.GetPage "/privacy").RelPermalink }}">{{ i18n "privacy" }}</a></p>
+</form>

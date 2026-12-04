@@ -1,0 +1,16 @@
+{{/* Links to this page in each language; falls back to that language's home page
+     when the current page has not been translated yet. */}}
+{{ $page := . }}
+<ul class="langs" aria-label="{{ i18n "language" }}">
+  {{ range hugo.Sites }}
+    {{ $lang := .Language }}
+    {{ $target := .Home }}
+    {{ range $page.AllTranslations }}
+      {{ if eq .Language.Name $lang.Name }}{{ $target = . }}{{ end }}
+    {{ end }}
+    <li>
+      <a href="{{ $target.RelPermalink }}" hreflang="{{ $lang.Locale }}" lang="{{ $lang.Locale }}" title="{{ $lang.Label }}"
+        {{- if eq $lang.Name site.Language.Name }} aria-current="true"{{ end }}>{{ upper $lang.Name }}</a>
+    </li>
+  {{ end }}
+</ul>

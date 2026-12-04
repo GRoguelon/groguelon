@@ -1,0 +1,64 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{/* Apply the saved theme before first paint to avoid a light/dark flash. */}}
+<script>
+  try {
+    var t = localStorage.getItem("theme");
+    if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+  } catch (e) {}
+</script>
+
+{{/* ── Title & description ─────────────────────────────────────────── */}}
+{{ $title := cond .IsHome (printf "%s · %s" site.Title site.Params.tagline) (printf "%s · %s" .Title site.Title) }}
+<title>{{ $title }}</title>
+{{ $desc := .Description | default .Summary | default site.Params.description | plainify | truncate 160 }}
+<meta name="description" content="{{ $desc }}">
+<meta name="author" content="{{ site.Title }}">
+{{ if .Draft }}<meta name="robots" content="noindex">{{ end }}
+
+{{/* ── Canonical & translations ────────────────────────────────────── */}}
+<link rel="canonical" href="{{ .Permalink }}">
+{{ range .AllTranslations }}
+  <link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
+{{ end }}
+{{/* x-default: the version Google shows when no language matches the visitor. */}}
+{{ $defaultLang := (index hugo.Sites 0).Language.Name }}
+{{ range .AllTranslations }}
+  {{ if eq .Language.Name $defaultLang }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}
+{{ end }}
+
+{{/* ── Social sharing (LinkedIn, Slack, X, …) ──────────────────────── */}}
+{{/* Image: a `cover.*` file in the article folder, else `image` in front matter, else the site default. */}}
+{{ $image := "" }}
+{{ with .Resources.GetMatch "cover.*" }}{{ $image = .Permalink }}
+{{ else }}{{ with .Params.image | default site.Params.image }}{{ $image = . | absURL }}{{ end }}{{ end }}
+{{ $isArticle := and .IsPage (eq .Section "blog") }}
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ cond .IsHome $title .Title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:type" content="{{ cond $isArticle "article" "website" }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="{{ replace site.Language.Locale "-" "_" }}">
+{{ range .Translations }}<meta property="og:locale:alternate" content="{{ replace .Language.Locale "-" "_" }}">{{ end }}
+{{ with $image }}<meta property="og:image" content="{{ . }}">{{ end }}
+{{ if $isArticle }}
+  <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+  <meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
+  <meta property="article:author" content="{{ (site.GetPage "/about").Permalink }}">
+{{ end }}
+<meta name="twitter:card" content="{{ cond (ne $image "") "summary_large_image" "summary" }}">
+
+{{ partial "structured-data.html" . }}
+
+<meta name="color-scheme" content="light dark">
+{{ with resources.Get "css/main.css" }}
+  {{ $css := . | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ end }}
+{{/* Markdown version of the page, for LLMs and AI agents. */}}
+{{ with .OutputFormats.Get "markdown" }}
+  <link rel="alternate" type="text/markdown" href="{{ .Permalink }}" title="Markdown">
+{{ end }}
+{{ with .OutputFormats.Get "rss" }}
+  <link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">
+{{ end }}

@@ -1,0 +1,13 @@
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <p>© {{ now.Year }} {{ site.Title }}</p>
+    <ul class="footer-links">
+      <li><a href="{{ (site.GetPage "/contact").RelPermalink }}">{{ i18n "contact" }}</a></li>
+      <li><a href="{{ (site.GetPage "/privacy").RelPermalink }}">{{ i18n "privacy" }}</a></li>
+      {{ with site.Params.linkedin }}<li><a href="{{ . }}" rel="me noopener">LinkedIn</a></li>{{ end }}
+      {{ with site.Params.github }}<li><a href="{{ . }}" rel="me noopener">GitHub</a></li>{{ end }}
+      <li><a href="{{ "index.xml" | relLangURL }}">RSS</a></li>
+      <li><a href="{{ "llms.txt" | relLangURL }}" title="Site summary for AI assistants (llmstxt.org)">llms.txt</a></li>
+    </ul>
+  </div>
+</footer>

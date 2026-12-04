@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale | default "en" }}">
+<head>
+  {{ partial "head.html" . }}
+</head>
+<body data-i18n-copy="{{ i18n "copy" }}" data-i18n-copied="{{ i18n "copied" }}" data-i18n-copy-code="{{ i18n "copy_code" }}">
+  <a class="skip-link" href="#main">{{ i18n "skip_to_content" }}</a>
+  {{ partial "header.html" . }}
+  <main id="main">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "translation-notice.html" . }}
+  {{ partial "footer.html" . }}
+  {{ partial "search.html" . }}
+  {{ with resources.Get "js/main.js" }}
+    {{ $js := . | js.Build (dict "minify" hugo.IsProduction) | fingerprint }}
+    <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+  {{ end }}
+</body>
+</html>

@@ -1,0 +1,15 @@
+{{/* Shown on pages whose front matter has `machine_translated: true`. */}}
+{{ if .Params.machine_translated }}
+  {{ $original := "" }}
+  {{ $defaultLang := (index hugo.Sites 0).Language.Name }}
+  {{ range .AllTranslations }}
+    {{ if eq .Language.Name $defaultLang }}{{ $original = . }}{{ end }}
+  {{ end }}
+  <aside class="wrap notice-wrap" aria-label="{{ i18n "translation_note" }}">
+    <p class="notice">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h8M8 3v2M10 5c0 4-3 7-6 8M6 9c1 2 3 3.5 5 4M13 21l4-9 4 9M14.5 18h5"/></svg>
+      <span>{{ i18n "machine_translated" }}</span>
+      {{ with $original }}<a href="{{ .RelPermalink }}" hreflang="{{ .Language.Locale }}">{{ i18n "read_original" }}</a>{{ end }}
+    </p>
+  </aside>
+{{ end }}

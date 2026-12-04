@@ -1,0 +1,11 @@
+# Hugo build output and caches (the site is built by GitHub Actions)
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Cloudflare Worker
+node_modules/
+.wrangler/
+.dev.vars
+
+.DS_Store

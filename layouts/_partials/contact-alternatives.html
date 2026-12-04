@@ -1,0 +1,9 @@
+{{/* Other ways to reach me, shared by the Contact page and the About page's contact section. */}}
+{{ if or site.Params.linkedin site.Params.github site.Params.email }}
+  <p class="contact-alt__title">{{ i18n "or_reach_me" }}</p>
+  <div class="actions actions--tight">
+    {{ with site.Params.linkedin }}<a class="btn btn--ghost" href="{{ . }}" rel="me noopener">LinkedIn</a>{{ end }}
+    {{ with site.Params.github }}<a class="btn btn--ghost" href="{{ . }}" rel="me noopener">GitHub</a>{{ end }}
+    {{ with site.Params.email }}<a class="btn btn--ghost" href="mailto:{{ . }}">{{ i18n "email_me" }}</a>{{ end }}
+  </div>
+{{ end }}

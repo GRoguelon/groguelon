@@ -1,0 +1,14 @@
+<dialog class="search" id="search" aria-label="{{ i18n "search" }}"
+  data-index="{{ "search.json" | relLangURL }}"
+  data-no-results="{{ i18n "search_no_results" }}"
+  data-hint="{{ i18n "search_hint" }}">
+  <form class="search__bar" role="search" method="dialog">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="search" name="q" placeholder="{{ i18n "search_placeholder" }}" autocomplete="off" spellcheck="false" aria-label="{{ i18n "search" }}">
+    <button class="search__close" type="button" data-search-close>
+      <kbd>Esc</kbd><span class="visually-hidden">{{ i18n "close" }}</span>
+    </button>
+  </form>
+  <p class="search__status muted" aria-live="polite" data-search-status></p>
+  <ul class="search__results" data-search-results></ul>
+</dialog>

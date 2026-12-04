@@ -1,0 +1,23 @@
+{{ define "main" }}
+{{ $about := site.GetPage "/about" }}
+<section class="hero wrap">
+  {{ with $about }}
+    <p class="eyebrow">{{ .Params.hero.eyebrow }}</p>
+    <h1 class="hero__title">{{ .Params.hero.headline }}</h1>
+    <p class="hero__lead">{{ .Params.hero.lead }}</p>
+    <div class="actions">
+      <a class="btn" href="{{ .RelPermalink }}">{{ i18n "see_what_i_do" }}</a>
+      <a class="btn btn--ghost" href="{{ (site.GetPage "/contact").RelPermalink }}">{{ i18n "get_in_touch" }}</a>
+    </div>
+  {{ end }}
+</section>
+
+{{ $posts := partial "blog-posts.html" . }}
+{{ with first 3 $posts }}
+<section class="section wrap">
+  <h2 class="section__title">{{ i18n "latest_writing" }}</h2>
+  {{ partial "post-list.html" . }}
+  <p><a href="{{ (site.GetPage "/blog").RelPermalink }}">{{ i18n "all_articles" }}</a></p>
+</section>
+{{ end }}
+{{ end }}

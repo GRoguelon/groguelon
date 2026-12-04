@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="section wrap">
+  <p class="eyebrow">404</p>
+  <h1 class="page-title">{{ i18n "not_found_title" }}</h1>
+  <p class="section__lead">{{ i18n "not_found_text" }}</p>
+  <div class="actions">
+    <a class="btn" href="{{ site.Home.RelPermalink }}">{{ i18n "not_found_home" }}</a>
+    <button class="btn btn--ghost" type="button" data-search-open>{{ i18n "search" }}</button>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,19 @@
+{{ define "main" }}
+<article class="section wrap">
+  <header class="article__header">
+    <h1>{{ .Title }}</h1>
+    {{ if eq .Section "blog" }}
+      <p class="article__meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time> · {{ i18n "reading_time" .ReadingTime }}</p>
+    {{ end }}
+  </header>
+  <div class="article__layout">
+    <div class="prose article__body">{{ .Content }}</div>
+    {{ if and (eq .Section "blog") (gt (len .Fragments.Headings) 0) }}
+      <aside class="toc" aria-labelledby="toc-title">
+        <p class="toc__title" id="toc-title">{{ i18n "on_this_page" }}</p>
+        {{ .TableOfContents }}
+      </aside>
+    {{ end }}
+  </div>
+</article>
+{{ end }}

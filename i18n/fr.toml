@@ -1,0 +1,67 @@
+about = 'À propos'
+blog = 'Blog'
+contact = 'Contact'
+skip_to_content = 'Aller au contenu'
+language = 'Langue'
+
+see_what_i_do = 'Découvrir ce que je fais'
+get_in_touch = 'Me contacter'
+latest_writing = 'Derniers articles'
+all_articles = 'Tous les articles →'
+coming_soon = 'Premiers articles bientôt disponibles.'
+reading_time = '{{ .Count }} min de lecture'
+page = 'Page'
+
+lets_talk = 'Discutons'
+download_cv = 'Télécharger mon CV'
+portrait_of = 'Portrait de {{ . }}'
+for_example = 'Par exemple :'
+what_i_do = 'Ce que je fais'
+about_me = 'Un peu plus sur moi'
+experience = "Là où j'ai fait la différence"
+skills = 'Compétences et outils'
+testimonials = "Ce qu'on dit de moi"
+email_me = "M'écrire"
+linkedin_cta = 'Me rejoindre sur LinkedIn'
+
+search = 'Rechercher'
+search_placeholder = 'Rechercher des articles et des pages…'
+search_no_results = 'Aucun résultat.'
+search_hint = 'Saisissez au moins 2 caractères.'
+close = 'Fermer'
+
+theme_system = 'Thème : système (cliquer pour clair)'
+theme_light = 'Thème : clair (cliquer pour sombre)'
+theme_dark = 'Thème : sombre (cliquer pour système)'
+
+machine_translated = "La traduction de cette page depuis l'anglais a été réalisée avec l'assistance d'un LLM."
+read_original = "Lire l'original"
+
+form_name = 'Votre nom'
+form_email = 'Votre e-mail'
+form_message = 'Votre message'
+form_send = 'Envoyer'
+form_sending = 'Envoi…'
+form_success = 'Merci ! Votre message a bien été envoyé. Je vous réponds rapidement.'
+form_error = "Désolé, le message n'a pas pu être envoyé. Réessayez ou contactez-moi sur LinkedIn."
+form_subject = 'Nouveau message depuis {{ . }}'
+or_reach_me = 'Vous préférez un autre canal ?'
+
+copy = 'Copier'
+copied = 'Copié !'
+copy_code = 'Copier le code dans le presse-papiers'
+
+menu = 'Menu'
+on_this_page = 'Sur cette page'
+
+not_found_title = 'Page introuvable'
+not_found_text = "La page que vous cherchez n'existe pas ou a été déplacée."
+not_found_home = "Retour à l'accueil"
+
+external_link = 'Externe'
+via = 'sur'
+opens_new_tab = 'ouvre un nouvel onglet'
+translation_note = 'Traduction'
+
+privacy = 'Confidentialité'
+form_privacy_note = 'Vos informations servent uniquement à vous répondre.'

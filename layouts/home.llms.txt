@@ -1,0 +1,39 @@
+{{- /* llms.txt — https://llmstxt.org — a Markdown index of the site for LLMs and AI agents. */ -}}
+{{- $about := site.GetPage "/about" -}}
+{{- $contact := site.GetPage "/contact" -}}
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+{{ with $about }}{{ with .Params.hero }}
+{{ .lead }}
+{{ end }}{{ end }}
+Every page below is also available as Markdown: append `index.html.md` to its URL. The full site content is in one file at {{ "llms-full.txt" | absLangURL }}.
+
+## Profile
+{{ with $about }}
+- [{{ .Title }}]({{ .Permalink }}index.html.md): {{ .Description }}
+{{- end }}
+{{- with $contact }}
+- [{{ .Title }}]({{ .Permalink }}index.html.md): {{ .Description }}
+{{- end }}
+{{- with site.Params.linkedin }}
+- [LinkedIn]({{ index (split . "?") 0 }}): professional profile
+{{- end }}
+{{- with site.Params.github }}
+- [GitHub]({{ . }}): open-source code
+{{- end }}
+
+## Blog
+{{ range partial "blog-posts.html" . }}
+{{- if .Params.external_url }}
+- [{{ .Title }}]({{ .Params.external_url }}): external article{{ with .Params.source }} by {{ . }}{{ end }}, recommended by {{ site.Title }}. {{ .Description }}
+{{- else }}
+- [{{ .Title }}]({{ .Permalink }}index.html.md): {{ .Description }}
+{{- end }}
+{{- end }}
+
+## Optional
+{{ range hugo.Sites }}{{ if ne .Language.Name site.Language.Name }}
+- [{{ .Language.Label }}]({{ .Home.Permalink }}llms.txt): this site in {{ .Language.Label }}
+{{- end }}{{ end }}
+- [RSS feed]({{ "index.xml" | absLangURL }}): latest articles

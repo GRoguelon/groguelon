@@ -1,0 +1,124 @@
+{{ define "main" }}
+{{ $p := .Params }}
+
+{{/* 1. Hero — who I am, in one sentence a recruiter can repeat */}}
+<section class="hero wrap">
+  <div class="hero__grid">
+    <div>
+      <p class="eyebrow">{{ $p.hero.eyebrow }}</p>
+      <h1 class="hero__title">{{ $p.hero.headline }}</h1>
+      <p class="hero__lead">{{ $p.hero.lead }}</p>
+      <div class="actions">
+        <a class="btn" href="#contact">{{ i18n "lets_talk" }}</a>
+        {{ with $p.hero.cv }}<a class="btn btn--ghost" href="{{ . | relURL }}">{{ i18n "download_cv" }}</a>{{ end }}
+      </div>
+      {{ with $p.hero.availability }}<p class="status"><span class="status__dot" aria-hidden="true"></span>{{ . }}</p>{{ end }}
+    </div>
+    {{ with $p.hero.photo }}
+      <img class="hero__photo" src="{{ . | relURL }}" alt="{{ i18n "portrait_of" site.Title }}" width="320" height="320">
+    {{ else }}
+      <div class="hero__photo hero__photo--placeholder" aria-hidden="true">{{ substr site.Title 0 1 }}</div>
+    {{ end }}
+  </div>
+</section>
+
+{{/* 2. Key numbers — proof at a glance */}}
+{{ with $p.highlights }}
+<section class="wrap">
+  <ul class="stats">
+    {{ range . }}
+    <li class="stat"><span class="stat__value">{{ .value }}</span><span class="stat__label">{{ .label }}</span></li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+
+{{/* 3. What I do — outcomes in plain language */}}
+{{ with $p.services }}
+<section class="section wrap" id="what-i-do">
+  <h2 class="section__title">{{ i18n "what_i_do" }}</h2>
+  {{ with $p.services_intro }}<p class="section__lead">{{ . }}</p>{{ end }}
+  <div class="cards">
+    {{ range . }}
+    <article class="card">
+      <h3>{{ .title }}</h3>
+      <p>{{ .text }}</p>
+      {{ with .example }}<p class="card__example"><strong>{{ i18n "for_example" }}</strong> {{ . }}</p>{{ end }}
+    </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{/* 4. Story — Markdown body of the page */}}
+{{ with .Content }}
+<section class="section wrap">
+  <h2 class="section__title">{{ i18n "about_me" }}</h2>
+  <div class="prose">{{ . }}</div>
+</section>
+{{ end }}
+
+{{/* 5. Experience — selected track record */}}
+{{ with $p.experience }}
+<section class="section wrap">
+  <h2 class="section__title">{{ i18n "experience" }}</h2>
+  <ol class="timeline">
+    {{ range . }}
+    <li class="timeline__item">
+      <div class="timeline__meta">{{ .period }}</div>
+      <div>
+        <h3>{{ .role }} <span class="muted">· {{ .company }}</span></h3>
+        {{ with .summary }}<p>{{ . }}</p>{{ end }}
+        {{ with .achievements }}<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+      </div>
+    </li>
+    {{ end }}
+  </ol>
+</section>
+{{ end }}
+
+{{/* 6. Skills — plain-language groups, technical keywords for those who search them */}}
+{{ with $p.skills }}
+<section class="section wrap">
+  <h2 class="section__title">{{ i18n "skills" }}</h2>
+  <div class="skills">
+    {{ range . }}
+    <div class="skills__group">
+      <h3>{{ .group }}</h3>
+      {{ with .plain }}<p class="muted">{{ . }}</p>{{ end }}
+      <ul class="tags">{{ range .items }}<li>{{ . }}</li>{{ end }}</ul>
+    </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{/* 7. Testimonials — social proof */}}
+{{ with $p.testimonials }}
+<section class="section wrap">
+  <h2 class="section__title">{{ i18n "testimonials" }}</h2>
+  <div class="cards">
+    {{ range . }}
+    <figure class="card quote">
+      <blockquote>“{{ .quote }}”</blockquote>
+      <figcaption><strong>{{ .name }}</strong><br><span class="muted">{{ .role }}</span></figcaption>
+    </figure>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{/* 8. Contact — the goal of the page */}}
+<section class="section wrap" id="contact">
+  <div class="cta">
+    <div class="cta__intro">
+      <h2>{{ $p.contact.title }}</h2>
+      <p>{{ $p.contact.text }}</p>
+      {{ partial "contact-alternatives.html" . }}
+    </div>
+    <div class="card contact-page__form">
+      {{ partial "contact-form.html" . }}
+    </div>
+  </div>
+</section>
+{{ end }}

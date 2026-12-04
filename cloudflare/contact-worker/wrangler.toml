@@ -1,0 +1,25 @@
+name = "contact-form"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+# Public settings (safe to commit). Your own address is NOT here: it is the
+# TO_ADDRESS secret, set with `npx wrangler secret put TO_ADDRESS`.
+[vars]
+# Sites allowed to post to this Worker (comma-separated, exact origins).
+ALLOWED_ORIGINS = "https://groguelon.fr,https://www.groguelon.fr,http://localhost:1313"
+# Sender shown in your inbox. Must be an address on your domain
+# (Email Routing: a domain on Cloudflare with Email Routing enabled;
+#  Resend: a domain verified in Resend).
+FROM_ADDRESS = "contact@groguelon.fr"
+FROM_NAME = "Website contact form"
+# Must match `honeypot` in hugo.toml [params.contact_form].
+HONEYPOT_FIELD = "_gotcha"
+
+# Cloudflare Email Routing. Remove this block if you use Resend instead.
+# No destination is pinned here (that would publish your address); the Worker
+# sends to TO_ADDRESS, which must be a verified destination in Email Routing.
+[[send_email]]
+name = "EMAIL"
+
+[observability]
+enabled = true

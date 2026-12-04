@@ -1,0 +1,37 @@
+<ul class="post-list">
+  {{ range . }}
+  {{ $post := . }}
+  {{ $foreign := ne .Language.Name site.Language.Name }}
+  {{ $external := .Params.external_url }}
+  {{ $host := "" }}
+  {{ with $external }}{{ $host = (urls.Parse .).Hostname | strings.TrimPrefix "www." }}{{ end }}
+  <li class="post-list__item{{ if $external }} post-list__item--external{{ end }}">
+    {{ if $external }}
+      <a href="{{ $external }}" target="_blank" rel="noopener external">
+    {{ else }}
+      <a href="{{ .RelPermalink }}"{{ if $foreign }} hreflang="{{ .Language.Locale }}"{{ end }}>
+    {{ end }}
+      <span class="post-list__title"{{ if $foreign }} lang="{{ .Language.Locale }}"{{ end }}>
+        {{- .Title -}}
+        {{ if $external }}<svg class="post-list__ext-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>{{ end }}
+        {{ if $foreign }} <span class="post-list__lang">{{ .Language.Label }}</span>{{ end }}
+        {{ if $external }}<span class="visually-hidden"> ({{ i18n "opens_new_tab" }})</span>{{ end }}
+      </span>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time>
+    </a>
+    {{ if $external }}
+      <p class="post-list__source">
+        <span class="post-list__badge">{{ i18n "external_link" }}</span>
+        {{ i18n "via" }} <strong>{{ .Params.source | default $host }}</strong>
+      </p>
+    {{ end }}
+    {{/* The hand-written `description` is shown in full; the auto-extracted
+         opening paragraph is only a fallback for posts that lack one. */}}
+    {{ with .Description }}
+      <p{{ if $foreign }} lang="{{ $post.Language.Locale }}"{{ end }}>{{ . }}</p>
+    {{ else }}
+      {{ with .Summary }}<p>{{ . | plainify | truncate 180 }}</p>{{ end }}
+    {{ end }}
+  </li>
+  {{ end }}
+</ul>

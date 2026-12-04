@@ -1,0 +1,20 @@
+{{- /* Search index for the current language: every regular page and blog post. */ -}}
+{{- $items := slice -}}
+{{- range site.RegularPages -}}
+  {{- if .Params.exclude_from_search }}{{ continue }}{{ end -}}
+  {{- $extra := slice (.Description | default "") -}}
+  {{- with .Params.hero }}{{ $extra = $extra | append (.headline | default "") (.lead | default "") }}{{ end -}}
+  {{- range .Params.services }}{{ $extra = $extra | append .title .text }}{{ end -}}
+  {{- range .Params.experience }}{{ $extra = $extra | append .role .company (.summary | default "") (delimit (.achievements | default slice) " ") }}{{ end -}}
+  {{- range .Params.skills }}{{ $extra = $extra | append .group (.plain | default "") (delimit (.items | default slice) " ") }}{{ end -}}
+  {{- $text := printf "%s %s" (delimit $extra " ") .Plain | replaceRE `\s+` " " | strings.TrimSpace -}}
+  {{- $item := dict
+      "title" .Title
+      "url" (.Params.external_url | default .RelPermalink)
+      "section" (cond (isset .Params "external_url") (i18n "external_link") (cond (eq .Section "blog") (i18n "blog") (i18n "page")))
+      "date" (cond (eq .Section "blog") (.Date | time.Format ":date_medium") "")
+      "content" ($text | truncate 6000 "")
+  -}}
+  {{- $items = $items | append $item -}}
+{{- end -}}
+{{- $items | jsonify -}}

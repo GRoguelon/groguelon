@@ -1,0 +1,22 @@
+{{- /* llms-full.txt — the whole site's content as Markdown, in one file. */ -}}
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+Source: {{ site.Home.Permalink }} · Index: {{ "llms.txt" | absLangURL }}
+
+{{ with site.GetPage "/about" }}
+---
+
+{{ partial "page-markdown.md" . }}
+{{ end }}
+{{- with site.GetPage "/contact" }}
+---
+
+{{ partial "page-markdown.md" . }}
+{{ end }}
+{{- range where (partial "blog-posts.html" .) "Params.external_url" "==" nil }}
+---
+
+{{ partial "page-markdown.md" . }}
+{{ end }}

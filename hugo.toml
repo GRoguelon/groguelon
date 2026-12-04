@@ -1,3 +1,108 @@
-baseURL = 'https://example.org/'
-locale = 'en-us'
-title = 'My New Hugo Project'
+baseURL = 'https://groguelon.fr/'
+title = 'Geoffrey Roguelon'
+disableKinds = ['taxonomy', 'term']
+enableRobotsTXT = true
+
+# ── Languages ────────────────────────────────────────────────────────────────
+# English is served at /, French at /fr/, Spanish at /es/.
+# Translate a page by adding a sibling file: about.md → about.fr.md, about.es.md
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
+
+[languages]
+  [languages.en]
+    label = 'English'
+    locale = 'en-US'
+    weight = 1
+    [languages.en.params]
+      tagline = 'Software Engineer'   # TODO: your headline, e.g. 'Senior Elixir Engineer'
+      description = 'Software engineer. I help teams build reliable products and ship them with confidence.'
+      linkedin = 'https://www.linkedin.com/in/geoffrey-roguelon-2857ab53/?locale=en-US'
+  [languages.fr]
+    label = 'Français'
+    locale = 'fr-FR'
+    weight = 2
+    [languages.fr.params]
+      tagline = 'Ingénieur logiciel'
+      description = "Ingénieur logiciel. J'aide les équipes à concevoir des produits fiables et à les livrer en toute confiance."
+      linkedin = 'https://www.linkedin.com/in/geoffrey-roguelon-2857ab53/?locale=fr-FR'
+  [languages.es]
+    label = 'Español (México)'
+    locale = 'es-MX'
+    weight = 3
+    [languages.es.params]
+      tagline = 'Ingeniero de software'
+      description = 'Ingeniero de software. Ayudo a los equipos a crear productos fiables y a lanzarlos con confianza.'
+      linkedin = 'https://www.linkedin.com/in/geoffrey-roguelon-2857ab53/?locale=en-US'
+
+[params]
+  # LinkedIn is set per language above (French profile vs English profile).
+  github = 'https://github.com/GRoguelon'
+  # Default image when a page is shared on LinkedIn, Slack, X… (1200×630 recommended).
+  # Put it in static/images/ and uncomment. Articles can override it with a cover.jpg in their folder.
+  # image = '/images/social-card.png'
+  # Optional public email. Leave empty to keep your address off the site
+  # entirely; visitors then use the contact form below.
+  email = ''
+
+  # Contact form: messages go to a form service, which forwards them to your
+  # inbox. Your address never appears in the page.
+  #   Formspree:  action = 'https://formspree.io/f/<form-id>', honeypot = '_gotcha'
+  #   Web3Forms:  action = 'https://api.web3forms.com/submit', honeypot = 'botcheck',
+  #               and add  [params.contact_form.hidden] access_key = '<key>'
+  [params.contact_form]
+    action = '' # TODO: URL of our Cloudflare Worker (planned, not built yet)
+    honeypot = '_gotcha'
+
+# Menu labels are translated through i18n/<lang>.toml using the identifier.
+[menus]
+  [[menus.main]]
+    identifier = 'about'
+    pageRef = '/about'
+    weight = 10
+  [[menus.main]]
+    identifier = 'blog'
+    pageRef = '/blog'
+    weight = 20
+
+# ── Search index ─────────────────────────────────────────────────────────────
+# Each language gets its own /search.json (e.g. /fr/search.json).
+[outputFormats.searchindex]
+  mediaType = 'application/json'
+  baseName = 'search'
+  isPlainText = true
+  notAlternative = true
+
+# ── LLM-friendly outputs (generative engine optimization) ───────────────────
+# /llms.txt (index, per llmstxt.org), /llms-full.txt (all content in one file),
+# and a Markdown twin of every page at the llmstxt.org convention: the page URL
+# + `index.html.md` (e.g. /about/index.html.md).
+[mediaTypes.'text/markdown']
+  suffixes = ['md']
+
+[outputFormats.llms]
+  mediaType = 'text/plain'
+  baseName = 'llms'
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.llmsfull]
+  mediaType = 'text/plain'
+  baseName = 'llms-full'
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.markdown]
+  mediaType = 'text/markdown'
+  baseName = 'index.html'
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ['html', 'rss', 'searchindex', 'llms', 'llmsfull']
+  page = ['html', 'markdown']
+
+# Article table of contents: list h2 and h3 headings.
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3

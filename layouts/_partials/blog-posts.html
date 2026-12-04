@@ -1,0 +1,15 @@
+{{/* Blog posts for the current language, newest first.
+     On French/Spanish sites, posts that exist only in the default language (English)
+     are included too, so untranslated articles are still listed.
+     Matching uses .Path (language-independent), which also works for entries
+     that have no page of their own (external links: build.render = never). */}}
+{{ $posts := where site.RegularPages "Section" "blog" }}
+{{ $default := index hugo.Sites 0 }}
+{{ if ne site.Language.Name $default.Language.Name }}
+  {{ $translated := slice }}
+  {{ range $posts }}{{ $translated = $translated | append .Path }}{{ end }}
+  {{ range where $default.RegularPages "Section" "blog" }}
+    {{ if not (in $translated .Path) }}{{ $posts = $posts | append . }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ return sort $posts "Date" "desc" }}

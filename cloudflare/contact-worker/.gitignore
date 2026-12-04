@@ -1,0 +1,4 @@
+node_modules/
+.wrangler/
+# Local secrets for `wrangler dev` (TO_ADDRESS, RESEND_API_KEY)
+.dev.vars

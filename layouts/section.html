@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="section wrap">
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ with .Content }}<div class="prose muted">{{ . }}</div>{{ end }}
+  {{ with partial "blog-posts.html" . }}
+    {{ partial "post-list.html" . }}
+  {{ else }}
+    <p class="muted">{{ i18n "coming_soon" }}</p>
+  {{ end }}
+</section>
+{{ end }}

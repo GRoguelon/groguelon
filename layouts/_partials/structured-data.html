@@ -1,0 +1,62 @@
+{{/* Schema.org JSON-LD: tells Google who the site is about and what each page is.
+     Person on the home and About pages, BlogPosting on articles. */}}
+{{ $about := site.GetPage "/about" }}
+{{ $sameAs := slice }}
+{{ with site.Params.linkedin }}{{ $sameAs = $sameAs | append (index (split . "?") 0) }}{{ end }}
+{{ with site.Params.github }}{{ $sameAs = $sameAs | append . }}{{ end }}
+
+{{ $person := dict
+  "@type" "Person"
+  "@id" (printf "%s#person" (index hugo.Sites 0).Home.Permalink)
+  "name" site.Title
+  "url" $about.Permalink
+  "jobTitle" site.Params.tagline
+  "sameAs" $sameAs
+}}
+{{ with $about }}{{ with .Params.hero.photo }}{{ $person = merge $person (dict "image" (. | absURL)) }}{{ end }}{{ end }}
+
+{{ $graph := slice }}
+{{ if .IsHome }}
+  {{ $graph = $graph | append (dict
+    "@type" "WebSite"
+    "name" site.Title
+    "url" site.Home.Permalink
+    "inLanguage" site.Language.Locale
+    "author" (dict "@id" (index $person "@id"))
+  ) $person }}
+{{ else if eq .Layout "about" }}
+  {{ $graph = $graph | append (dict
+    "@type" "ProfilePage"
+    "url" .Permalink
+    "name" .Title
+    "inLanguage" site.Language.Locale
+    "mainEntity" $person
+  ) }}
+{{ else if eq .Layout "contact" }}
+  {{ $graph = $graph | append (dict
+    "@type" "ContactPage"
+    "url" .Permalink
+    "name" .Title
+    "inLanguage" site.Language.Locale
+    "about" $person
+  ) }}
+{{ else if and .IsPage (eq .Section "blog") }}
+  {{ $post := dict
+    "@type" "BlogPosting"
+    "headline" .Title
+    "description" (.Description | default .Summary | plainify)
+    "url" .Permalink
+    "mainEntityOfPage" .Permalink
+    "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")
+    "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+    "inLanguage" site.Language.Locale
+    "wordCount" .WordCount
+    "author" $person
+  }}
+  {{ with .Resources.GetMatch "cover.*" }}{{ $post = merge $post (dict "image" .Permalink) }}{{ end }}
+  {{ $graph = $graph | append $post }}
+{{ end }}
+
+{{ with $graph }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" . | jsonify | safeJS }}</script>
+{{ end }}
