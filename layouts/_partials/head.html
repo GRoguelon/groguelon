@@ -51,6 +51,11 @@
 {{ partial "structured-data.html" . }}
 
 <meta name="color-scheme" content="light dark">
+{{/* Icons: SVG for modern browsers, ICO fallback, Apple touch icon, Android manifest. */}}
+<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="32x32">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+<link rel="manifest" href="{{ "site.webmanifest" | relURL }}">
 {{ with resources.Get "css/main.css" }}
   {{ $css := . | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
