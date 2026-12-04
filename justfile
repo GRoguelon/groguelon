@@ -58,6 +58,10 @@ publish: (translate "--check")
     if [ -n "$(git status --porcelain)" ]; then
         echo "✗ Commit or stash your changes first:" >&2; git status --short >&2; exit 1
     fi
+    git fetch --quiet origin main
+    if [ "$(git rev-list --count origin/main..main)" = "0" ]; then
+        echo "✓ Nothing new to publish: GitHub already has the latest commit."; exit 0
+    fi
     hugo --gc --minify --destination "${TMPDIR:-/tmp}/site-publish-check" --quiet
     echo "✓ Site builds. Pushing to GitHub…"
     git push origin main
