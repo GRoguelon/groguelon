@@ -1,9 +1,9 @@
 ---
 title: 'Presentamos Dowser: clientes de Elasticsearch y OpenSearch para Elixir que hablan el idioma de la API'
 date: 2026-12-04T12:30:00-06:00
-draft: true
+draft: false
 description: 'Dos clientes de Elixir para Elasticsearch y OpenSearch fieles a los nombres de la API oficial. Para búsqueda, logs de LLM y RAG, probados en producción.'
-source_hash: 495567091098
+source_hash: 4eeaebdbcf54
 machine_translated: true
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: 'Introducing Dowser: Elasticsearch and OpenSearch clients for Elixir that speak the API'
 date: 2026-12-04T12:30:00-06:00
-draft: true
+draft: false
 description: 'Two Elixir clients for Elasticsearch and OpenSearch that follow the official API names. Built for search, LLM logs and RAG, and proven in production at scale.'
 ---
 
