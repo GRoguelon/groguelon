@@ -2,7 +2,7 @@
 title: Confidentialité
 description: "Aucun cookie, aucun pistage, aucune mesure d'audience. Comment ce site traite vos données, y compris les messages envoyés via le formulaire de contact."
 lastmod: 2026-12-04
-source_hash: af4807faa48f
+source_hash: cc93ad0e3858
 machine_translated: true
 ---
 
@@ -27,7 +27,8 @@ Geoffrey Roguelon, auteur de ce site, est responsable du traitement de vos donn�
 - **Finalité :** uniquement lire votre message et vous répondre. Je ne les utilise jamais à des fins commerciales et ne les partage ni ne les vends.
 - **Base légale :** votre consentement, donné lors de l'envoi du message (RGPD, art. 6, paragraphe 1, a).
 - **Sous-traitants :**
-  - **Cloudflare, Inc.** reçoit le formulaire et le transmet par e-mail (Cloudflare Workers et Email Routing) ;
+  - **Cloudflare, Inc.** reçoit le formulaire (Cloudflare Workers) ;
+  - **Resend, Inc.** me le transmet par e-mail ;
   - **Google LLC** conserve le message dans ma boîte Gmail.
 - **Durée de conservation :** les messages sont supprimés 12 mois après notre dernier échange, ou plus tôt si vous le demandez.
 

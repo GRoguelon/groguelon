@@ -1,90 +1,131 @@
 ---
 title: Sobre mí
 layout: about
-description: "Ingeniero de software que convierte problemas complejos en productos confiables. Conoce lo que hago, cómo trabajo y cómo contactarme."
-source_hash: 0f36720edd2a
+description: "CTO e ingeniero de software con más de 13 años creando plataformas escalables y equipos de ingeniería en salud y fintech. Entusiasta de Elixir."
+source_hash: 24212182c68a
 machine_translated: true   # muestra el aviso "traducido con ayuda de IA"; cámbialo a false después de revisarlo
 
-# ─────────────────────────────────────────────────────────────────────────────
-# TODO LO QUE SIGUE ES TEXTO DE EJEMPLO. Reemplázalo con tu historia real.
-# Consejo: escribe para alguien inteligente que no es ingeniero. Empieza por los
-# resultados (qué cambió para el negocio o los usuarios) y luego menciona la
-# tecnología como detalle de apoyo.
-# ─────────────────────────────────────────────────────────────────────────────
+# Escrito para reclutadores y personas que no son ingenieros: primero los resultados, luego la tecnología.
 
 hero:
   eyebrow: "Hola, soy Geoffrey 👋"
-  headline: "Desarrollo software en el que las empresas pueden confiar."
-  lead: "Soy ingeniero de software. Ayudo a los equipos a convertir sus ideas en productos que funcionan, que escalan y que son fáciles de cambiar. Para mí, comunicarse con claridad importa tanto como escribir buen código."
-  availability: "Abierto a nuevas oportunidades"   # elimina esta línea para ocultar la insignia
-  # photo: "/images/geoffrey.jpg"            # coloca el archivo en static/images/
-  # cv: "/files/geoffrey-roguelon-cv.pdf"    # coloca el archivo en static/files/
+  headline: "Construyo plataformas confiables, y los equipos que las hacen posibles."
+  lead: "Soy CTO e ingeniero de software con más de 13 años de experiencia. He escalado una plataforma de salud a millones de registros, he creado APIs para los bancos más grandes de Estados Unidos y he hecho crecer equipos de ingeniería de unas cuantas personas a decenas, sin dejar de programar."
+  # availability: "Abierto a nuevas oportunidades"   # descomenta para mostrar la insignia verde
+  # photo: "/images/geoffrey.jpg"              # coloca el archivo en static/images/
+  # cv: "/files/geoffrey-roguelon-cv.pdf"      # coloca el archivo en static/files/
 
 highlights:
-  - value: "10+"
-    label: "años desarrollando software"
-  - value: "X"
-    label: "productos lanzados a producción"
-  - value: "X"
-    label: "ingenieros a los que he dado mentoría"
-  - value: "X %"
-    label: "un resultado del que estés orgulloso"
+  - value: "13+"
+    label: "años de experiencia profesional en ingeniería de software"
+  - value: "2×"
+    label: "CTO, en salud y fintech"
+  - value: "20"
+    label: "ingenieros liderados en un solo departamento"
+  - value: "Millones"
+    label: "de registros en una plataforma que construí desde el primer día"
 
-services_intro: "En pocas palabras, así ayudo a los equipos con los que trabajo."
+services_intro: "En pocas palabras, así ayudo a las empresas."
 services:
-  - title: "Crear productos de principio a fin"
-    text: "Desde la primera idea hasta un producto en manos de los usuarios: diseño, desarrollo y lanzo aplicaciones web."
-    example: "Reemplázalo con un proyecto real y su impacto."
-  - title: "Hacer sistemas confiables y rápidos"
-    text: "Me aseguro de que el software siga funcionando cuando más importa: cuando crece el tráfico, cuando algo falla, cuando cambia el equipo."
-    example: "Reemplázalo con una mejora real (p. ej., reducir a la mitad el tiempo de carga)."
-  - title: "Llevar la IA a productos reales"
-    text: "Ayudo a los equipos a identificar dónde la IA realmente aporta valor y luego a integrarla de forma segura, útil y fácil de mantener."
-    example: "Reemplázalo con una funcionalidad de IA real que hayas lanzado."
-  - title: "Liderar y hacer crecer equipos"
-    text: "Doy mentoría a ingenieros, defino la dirección técnica y ayudo a los equipos a entregar más rápido sin sacrificar calidad."
-    example: "Reemplázalo con un resultado real de liderazgo."
+  - title: "Construir plataformas que escalan"
+    text: "Diseño y desarrollo software que se mantiene rápido y confiable a medida que el negocio crece, desde la primera línea de código hasta los datos de millones de usuarios."
+    example: "En CoreCare construí la plataforma desde el primer día y la escalé a millones de registros de residentes, manteniendo tiempos de respuesta de menos de un segundo durante un crecimiento exponencial."
+  - title: "Formar y liderar equipos de ingeniería"
+    text: "Contrato, estructuro y lidero equipos de ingeniería, defino la dirección técnica y administro presupuestos para que el equipo entregue lo que el negocio necesita."
+    example: "Formé el equipo de ingeniería de 15 personas de CoreCare, lideré un departamento de 20 ingenieros en Arcus y ayudé a Nubank México a crecer de unos cuantos ingenieros a varias decenas."
+  - title: "Lanzar con seguridad en industrias reguladas"
+    text: "La salud y las finanzas exigen seguridad y confianza. Integro el cumplimiento normativo en el producto desde el inicio, en lugar de agregarlo como parche después."
+    example: "Cumplimiento de HIPAA y certificación SOC 2 en CoreCare; PCI DSS Nivel 1 y SOC 1 en Arcus."
+  - title: "Conectar sistemas complejos"
+    text: "Hago que los productos se comuniquen con los sistemas de los que dependen, como bancos, redes de pago y sistemas de expedientes clínicos, de forma confiable y a gran volumen."
+    example: "Integraciones con sistemas de expedientes clínicos, Medicaid y Medicare en varios estados de EE. UU., la red de pago de facturas de Mastercard y más de 30,000 integraciones de datos."
 
 experience:
-  - period: "2022 — Actualidad"
-    role: "Ingeniero de software sénior"
-    company: "Nombre de la empresa"
-    summary: "Una frase sobre lo que hace la empresa y para qué te contrataron."
+  - period: "2020 — Actualidad"
+    role: "CTO"
+    company: "CoreCare · Remoto"
+    summary: "Software de salud para proveedores de cuidados en EE. UU. Lidero la ingeniería desde el primer día."
     achievements:
-      - "Un logro enfocado en resultados, idealmente con una cifra."
-      - "Otro logro que un reclutador pueda repetir de corrido."
-  - period: "2018 — 2022"
+      - "Diseñé la plataforma desde cero y la escalé a millones de registros de residentes, con datos precisos en tiempo real."
+      - "La conecté con sistemas de expedientes clínicos electrónicos y con proveedores de Medicaid y Medicare en varios estados de EE. UU."
+      - "Obtuve la certificación SOC 2 y el cumplimiento de HIPAA con sólidas prácticas de seguridad de datos y auditoría."
+      - "Formé y lidero un equipo de ingeniería de 15 personas, a cargo de la contratación, la dirección técnica y el presupuesto."
+      - "Mantuve tiempos de respuesta de menos de un segundo a pesar del crecimiento exponencial de usuarios."
+  - period: "2019 — 2020"
+    role: "Engineering Manager"
+    company: "Nubank México · Ciudad de México"
+    summary: "El lanzamiento del banco digital en México. Más tarde, Nubank salió a bolsa."
+    achievements:
+      - "Ayudé a hacer crecer el equipo de ingeniería de unos cuantos ingenieros a varias decenas, liderando la contratación internacional y el onboarding con los equipos de Brasil."
+      - "Adapté productos brasileños existentes al mercado mexicano y los lancé."
+      - "Mantuve bajo control los costos de la nube a lo largo de lanzamientos sucesivos, trabajando con AWS."
+  - period: "2017 — 2019"
+    role: "Ingeniero sénior → VP of Engineering → CTO"
+    company: "Arcus (adquirida por Mastercard) · Ciudad de México"
+    summary: "Tecnología de pagos para bancos de EE. UU. Dos ascensos en dos años."
+    achievements:
+      - "Como CTO, lideré un departamento de 20 ingenieros que desarrollaba APIs que procesan millones de solicitudes al mes, manteniendo costos bajos y márgenes altos."
+      - "Diseñé la arquitectura de la API xChange, creada para atender a los cinco bancos más grandes de EE. UU., y me reuní con esos bancos para temas de preventa técnica, cumplimiento y éxito del cliente."
+      - "Participé en la obtención del cumplimiento de PCI DSS Nivel 1 y SOC 1."
+      - "Integré la red de pago de facturas de Mastercard (hasta 10,000 transacciones al día) y entregué más de 30,000 integraciones de datos."
+  - period: "2015 — 2016"
+    role: "Ingeniero de software → Ingeniero de software sénior"
+    company: "Ezakus & NP6 · Burdeos, Francia"
+    summary: "Ad tech y software de marketing. Ezakus fue adquirida por NP6."
+    achievements:
+      - "Lideré un equipo de 3 ingenieros que construyó una plataforma de eventos que envía 15 millones de correos al día."
+      - "Desarrollé un sistema de pujas publicitarias que responde a Google Ad Exchange en menos de 50 milisegundos."
+      - "Mantuve una plataforma de big data que procesa más de 40 TB de datos al mes."
+      - "Migré la infraestructura a Google Cloud y Kubernetes para reducir costos."
+  - period: "2012 — 2015"
     role: "Ingeniero de software"
-    company: "Nombre de la empresa"
-    summary: "Una frase sobre el contexto."
+    company: "Snapp' · Burdeos, Francia"
+    summary: "Estudio de apps móviles."
     achievements:
-      - "Un logro enfocado en resultados."
+      - "Desarrollé las APIs de backend, los paneles de administración y los dashboards de engagement de usuarios detrás de apps móviles."
 
 skills:
-  - group: "Desarrollo de productos"
-    plain: "Convertir requerimientos en software funcional y bien probado."
-    items: ["Elixir", "Phoenix", "LiveView", "PostgreSQL"]
-  - group: "IA y automatización"
-    plain: "Usar la IA donde realmente ayuda a los usuarios."
-    items: ["Integración de LLM", "Diseño de prompts", "Agentes de IA"]
-  - group: "Trabajo con personas"
-    plain: "Lo que de verdad hace que los proyectos salgan bien."
-    items: ["Mentoría", "Redacción técnica", "Comunicación con stakeholders"]
+  - group: "Liderazgo de ingeniería"
+    plain: "Formar equipos y definir cómo trabajan."
+    items: ["Contratación", "Dirección técnica", "Gestión de presupuestos", "Mentoría", "Planeación de producto"]
+  - group: "Back-end y sistemas distribuidos"
+    plain: "El motor del producto: rápido, confiable y escalable."
+    items: ["Elixir", "Phoenix", "LiveView", "Ruby on Rails", "Clojure", "Java", "PostgreSQL", "Elasticsearch", "CockroachDB"]
+  - group: "Nube e infraestructura"
+    plain: "Operarlo todo de forma segura y rentable."
+    items: ["AWS", "Google Cloud", "Terraform / OpenTofu", "Docker", "Kubernetes"]
+  - group: "Seguridad y cumplimiento"
+    plain: "Ganarse la confianza en industrias reguladas."
+    items: ["HIPAA", "SOC 2", "PCI DSS", "SOC 1"]
 
-testimonials:
-  - quote: "Reemplázalo con una cita breve de un exjefe, colega o cliente."
-    name: "Nombre"
-    role: "Puesto, Empresa"
+facts:
+  - label: "Formación"
+    value: "Maestría en Ingeniería, Redes y Sistemas de Información, ENSEIRB-MATMECA (Burdeos, 2012)"
+  - label: "Programando desde"
+    value: "2008"
+  - label: "Stack favorito"
+    value: "Elixir, Phoenix y LiveView"
+  - label: "Código abierto"
+    value: "github.com/GRoguelon"
+    url: "https://github.com/GRoguelon"
+  - label: "Hackatón"
+    value: "3 categorías ganadas con Bobby, una app para tus traslados diarios (2014)"
+
+# Oculto por ahora: descomenta para mostrar la sección "Lo que dicen de mí".
+# testimonials:
+#   - quote: "Reemplázalo con una cita breve de un exjefe, colega o cliente."
+#     name: "Nombre"
+#     role: "Puesto, Empresa"
 
 contact:
   title: "Trabajemos juntos"
-  text: "Ya sea que estés contratando, iniciando un proyecto o simplemente quieras intercambiar ideas, escríbeme. Normalmente respondo en uno o dos días."
+  text: "Ya sea que estés contratando, iniciando un proyecto o quieras platicar sobre liderazgo de ingeniería, Elixir o cómo escalar una plataforma, escríbeme. Normalmente respondo en uno o dos días."
 ---
 
-<!-- Tu historia, en Markdown. Con 2 o 3 párrafos cortos basta. -->
+Escribí mi primer programa hace unos 18 años y convertí esa pasión en mi carrera en 2012, después de una maestría en Ingeniería, con especialidad en redes y sistemas de información, en ENSEIRB-MATMECA, en Burdeos, Francia.
 
-Empecé a programar porque… (reemplázalo con cómo llegaste a este campo — la gente recuerda más las historias que los puestos).
+Empecé en Burdeos desarrollando backends para apps móviles, ad tech y sistemas de big data. En 2017 me mudé a la Ciudad de México, donde me uní a una fintech que atendía a los bancos más grandes de Estados Unidos y pasé de ingeniero sénior a CTO; después ayudé a Nubank a lanzarse en México. Desde 2020 soy el CTO de CoreCare, donde construí desde cero la plataforma y el equipo de ingeniería.
 
-Hoy me enfoco en… (lo que te gusta hacer y por qué es importante para quienes usan tu trabajo).
+Lo que más disfruto es convertir problemas complejos en soluciones limpias y sencillas, y formar equipos que hagan lo mismo. Mi lenguaje favorito es Elixir, y mantengo bibliotecas de código abierto para él [en GitHub](https://github.com/GRoguelon).
 
-Fuera del trabajo, yo… (un detalle personal te hace más cercano).
+Un dato curioso: en 2014, Bobby, un proyecto personal que combinaba más de 50 fuentes de datos abiertos en un asistente para tus traslados diarios, ganó tres categorías en un hackatón.

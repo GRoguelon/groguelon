@@ -56,6 +56,12 @@ Example: {{ . }}
 - **{{ .group }}**{{ with .plain }}: {{ . }}{{ end }} ({{ delimit .items ", " }})
 {{- end }}
 {{ end -}}
+{{ with .Params.facts }}
+## Quick facts
+{{ range . }}
+- **{{ .label }}:** {{ if .url }}[{{ .value }}]({{ .url }}){{ else }}{{ .value }}{{ end }}
+{{- end }}
+{{ end -}}
 {{ with .Params.testimonials }}
 ## Testimonials
 {{ range . }}

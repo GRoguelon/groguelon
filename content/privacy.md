@@ -25,7 +25,8 @@ Geoffrey Roguelon, the author of this website, is responsible for your data. You
 - **Why:** only to read your message and reply to you. I never use it for marketing and never share or sell it.
 - **Legal basis:** your consent, given when you send the message (GDPR, Art. 6(1)(a)).
 - **Who processes it on my behalf:**
-  - **Cloudflare, Inc.** receives the form and forwards it by email (Cloudflare Workers and Email Routing);
+  - **Cloudflare, Inc.** receives the form (Cloudflare Workers);
+  - **Resend, Inc.** sends it to me by email;
   - **Google LLC** stores the message in my Gmail inbox.
 - **How long:** messages are deleted 12 months after our last exchange, or sooner if you ask.
 

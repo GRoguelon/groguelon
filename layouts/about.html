@@ -54,7 +54,20 @@
 {{ with .Content }}
 <section class="section wrap">
   <h2 class="section__title">{{ i18n "about_me" }}</h2>
-  <div class="prose">{{ . }}</div>
+  <div class="story">
+    <div class="prose">{{ . }}</div>
+    {{ with $p.facts }}
+      <aside class="card facts" aria-labelledby="facts-title">
+        <h3 id="facts-title" class="facts__title">{{ i18n "quick_facts" }}</h3>
+        <dl>
+          {{ range . }}
+            <dt>{{ .label }}</dt>
+            <dd>{{ if .url }}<a href="{{ .url }}" rel="noopener">{{ .value }}</a>{{ else }}{{ .value }}{{ end }}</dd>
+          {{ end }}
+        </dl>
+      </aside>
+    {{ end }}
+  </div>
 </section>
 {{ end }}
 

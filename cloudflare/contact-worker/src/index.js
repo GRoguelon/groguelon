@@ -4,12 +4,8 @@
 // validates it, drops bot submissions, and emails the message to you.
 // Your address is a secret (TO_ADDRESS) and never appears in the site.
 //
-// Email delivery, picked automatically:
-//   - Resend API, when the RESEND_API_KEY secret is set;
-//   - otherwise Cloudflare Email Routing, through the `EMAIL` send_email binding.
-
-import { EmailMessage } from "cloudflare:email";
-import { createMimeMessage } from "mimetext";
+// Email is delivered through the Resend API (RESEND_API_KEY secret).
+// No dependencies: it only uses fetch, so it runs on the plain Workers runtime.
 
 const LIMITS = { name: 120, email: 200, message: 5000, subject: 200 };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -60,8 +56,7 @@ export default {
     ].join("\n");
 
     try {
-      if (env.RESEND_API_KEY) await sendWithResend(env, { subject, text, replyTo: email, name });
-      else await sendWithEmailRouting(env, { subject, text, replyTo: email, name });
+      await sendWithResend(env, { subject, text, replyTo: email });
     } catch (error) {
       console.error("Email delivery failed:", error);
       return reply(502, { ok: false, error: "Could not send the message" });
@@ -69,16 +64,6 @@ export default {
     return reply(200, { ok: true });
   },
 };
-
-async function sendWithEmailRouting(env, { subject, text, replyTo, name }) {
-  const mime = createMimeMessage();
-  mime.setSender({ name: env.FROM_NAME || "Website contact form", addr: env.FROM_ADDRESS });
-  mime.setRecipient(env.TO_ADDRESS);
-  mime.setSubject(subject);
-  mime.setHeader("Reply-To", `${name.replace(/[^\p{L}\p{N} .'-]/gu, "")} <${replyTo}>`);
-  mime.addMessage({ contentType: "text/plain", data: text });
-  await env.EMAIL.send(new EmailMessage(env.FROM_ADDRESS, env.TO_ADDRESS, mime.asRaw()));
-}
 
 async function sendWithResend(env, { subject, text, replyTo }) {
   const response = await fetch("https://api.resend.com/emails", {

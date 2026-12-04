@@ -454,3 +454,13 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
 }
 .contact-form__privacy { margin: 0; font-size: 0.8125rem; color: var(--muted); }
 .contact-form__privacy a { color: inherit; }
+
+/* ── About: story + quick facts ────────────────────────────────────── */
+.story { display: grid; gap: 2rem; align-items: start; }
+.facts__title { margin: 0 0 1rem; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.facts dl { margin: 0; display: grid; gap: 0.9rem; }
+.facts dt { font-size: 0.8125rem; color: var(--muted); }
+.facts dd { margin: 0.1rem 0 0; font-weight: 500; }
+@media (min-width: 56rem) {
+  .story { grid-template-columns: minmax(0, var(--measure)) minmax(16rem, 1fr); justify-content: space-between; gap: 4rem; }
+}

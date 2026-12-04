@@ -1,87 +1,129 @@
 ---
 title: About me
 layout: about
-description: "Software engineer who turns complex problems into reliable products. Learn what I do, how I work, and how to reach me."
+description: "CTO and software engineer with 13+ years building scalable platforms and engineering teams in healthcare and fintech. Elixir enthusiast."
 
-# ─────────────────────────────────────────────────────────────────────────────
-# EVERYTHING BELOW IS PLACEHOLDER TEXT. Replace it with your real story.
-# Tip: write for a smart non-engineer. Lead with outcomes (what changed for the
-# business/users), then mention the technology as supporting detail.
-# ─────────────────────────────────────────────────────────────────────────────
+# Written for recruiters and non-engineers: outcomes first, technology second.
 
 hero:
   eyebrow: "Hi, I'm Geoffrey 👋"
-  headline: "I build software that businesses can rely on."
-  lead: "I'm a software engineer who helps teams turn ideas into products that work, scale and are easy to change. I care about clear communication as much as clean code."
-  availability: "Open to new opportunities"   # remove this line to hide the badge
-  # photo: "/images/geoffrey.jpg"            # put the file in static/images/
-  # cv: "/files/geoffrey-roguelon-cv.pdf"    # put the file in static/files/
+  headline: "I build reliable platforms, and the teams behind them."
+  lead: "I'm a CTO and software engineer with 13+ years of experience. I've scaled a healthcare platform to millions of records, built APIs for the largest U.S. banks, and grown engineering teams from a handful of people to dozens, while staying hands-on with the code."
+  # availability: "Open to new opportunities"   # uncomment to show the green badge
+  # photo: "/images/geoffrey.jpg"              # put the file in static/images/
+  # cv: "/files/geoffrey-roguelon-cv.pdf"      # put the file in static/files/
 
 highlights:
-  - value: "10+"
-    label: "years building software"
-  - value: "X"
-    label: "products shipped to production"
-  - value: "X"
-    label: "engineers mentored"
-  - value: "X%"
-    label: "a result you're proud of"
+  - value: "13+"
+    label: "years of professional software engineering"
+  - value: "2×"
+    label: "CTO, in healthcare and fintech"
+  - value: "20"
+    label: "engineers led in a single department"
+  - value: "Millions"
+    label: "of records on a platform I built from day one"
 
-services_intro: "In plain terms, here's how I help the teams I work with."
+services_intro: "In plain terms, here's how I help companies."
 services:
-  - title: "Build products end to end"
-    text: "From the first idea to a live product in users' hands — I design, build and launch web applications."
-    example: "Replace with a real project and its impact."
-  - title: "Make systems reliable and fast"
-    text: "I make sure software keeps working when it matters most: when traffic grows, when things break, when the team changes."
-    example: "Replace with a real improvement (e.g. cut page load time in half)."
-  - title: "Bring AI into real products"
-    text: "I help teams figure out where AI genuinely adds value, and then build it in a way that's safe, useful and maintainable."
-    example: "Replace with a real AI feature you shipped."
-  - title: "Lead and grow engineering teams"
-    text: "I mentor engineers, set technical direction and help teams ship faster without cutting corners."
-    example: "Replace with a real leadership outcome."
+  - title: "Build platforms that scale"
+    text: "I design and build software that stays fast and reliable as the business grows, from the first line of code to millions of users' data."
+    example: "At CoreCare, I built the platform from day one and scaled it to millions of resident records, keeping response times under a second through exponential growth."
+  - title: "Build and lead engineering teams"
+    text: "I hire, structure and lead engineering teams, set the technical direction, and manage budgets so the team delivers what the business needs."
+    example: "I built CoreCare's 15-person engineering team, led a 20-engineer department at Arcus, and helped Nubank Mexico grow from a few engineers to several dozen."
+  - title: "Ship safely in regulated industries"
+    text: "Healthcare and finance demand security and trust. I build compliance into the product from the start instead of bolting it on later."
+    example: "HIPAA compliance and SOC 2 certification at CoreCare; PCI DSS Level 1 and SOC 1 at Arcus."
+  - title: "Connect complex systems"
+    text: "I make products talk to the systems they depend on, such as banks, payment networks and health record systems, reliably and at volume."
+    example: "Integrations with health record systems, Medicaid and Medicare across U.S. states, Mastercard's bill-payment network, and 30,000+ data integrations."
 
 experience:
-  - period: "2022 — Present"
-    role: "Senior Software Engineer"
-    company: "Company name"
-    summary: "One sentence on what the company does and what you were hired to do."
+  - period: "2020 — Present"
+    role: "CTO"
+    company: "CoreCare · Remote"
+    summary: "Healthcare software for U.S. care providers. I've led engineering since day one."
     achievements:
-      - "Outcome-focused achievement, ideally with a number."
-      - "Another achievement a recruiter could repeat in one breath."
-  - period: "2018 — 2022"
+      - "Designed and scaled the platform from scratch to millions of resident records, with real-time data accuracy."
+      - "Connected it to electronic health record systems, Medicaid and Medicare providers across several U.S. states."
+      - "Achieved SOC 2 certification and HIPAA compliance with strong data security and audit practices."
+      - "Built and lead a 15-person engineering team, owning hiring, technical direction and budget."
+      - "Kept response times under one second despite exponential user growth."
+  - period: "2019 — 2020"
+    role: "Engineering Manager"
+    company: "Nubank Mexico · Mexico City"
+    summary: "The digital bank's launch in Mexico. Nubank later went public."
+    achievements:
+      - "Helped grow the engineering team from a few engineers to several dozen, leading international hiring and onboarding with the Brazilian teams."
+      - "Adapted existing Brazilian products to the Mexican market and launched them."
+      - "Kept cloud costs under control across successive launches, working with AWS."
+  - period: "2017 — 2019"
+    role: "Senior Engineer → VP of Engineering → CTO"
+    company: "Arcus (acquired by Mastercard) · Mexico City"
+    summary: "Payments technology for U.S. banks. Promoted twice in two years."
+    achievements:
+      - "As CTO, led a 20-engineer department building APIs that handle millions of requests per month, while keeping costs low and margins high."
+      - "Architected the xChange API, built to serve the five largest U.S. banks, and met with those banks on sales engineering, compliance and customer success."
+      - "Took part in achieving PCI DSS Level 1 and SOC 1 compliance."
+      - "Integrated Mastercard's bill-payment network (up to 10,000 transactions per day) and delivered over 30,000 data integrations."
+  - period: "2015 — 2016"
+    role: "Software Engineer → Senior Software Engineer"
+    company: "Ezakus & NP6 · Bordeaux, France"
+    summary: "Ad tech and marketing software. Ezakus was acquired by NP6."
+    achievements:
+      - "Led a team of 3 engineers building an event platform that sends 15 million emails per day."
+      - "Built an ad bidding system answering Google Ad Exchange in under 50 milliseconds."
+      - "Maintained a big-data platform processing over 40 TB of data per month."
+      - "Migrated the infrastructure to Google Cloud and Kubernetes to reduce costs."
+  - period: "2012 — 2015"
     role: "Software Engineer"
-    company: "Company name"
-    summary: "One sentence on the context."
+    company: "Snapp' · Bordeaux, France"
+    summary: "Mobile app studio."
     achievements:
-      - "Outcome-focused achievement."
+      - "Built the backend APIs, admin back-offices and user engagement dashboards behind mobile apps."
 
 skills:
-  - group: "Building products"
-    plain: "Turning requirements into working, well-tested software."
-    items: ["Elixir", "Phoenix", "LiveView", "PostgreSQL"]
-  - group: "AI & automation"
-    plain: "Using AI where it actually helps users."
-    items: ["LLM integration", "Prompt design", "AI agents"]
-  - group: "Working with people"
-    plain: "The part that makes projects actually succeed."
-    items: ["Mentoring", "Technical writing", "Stakeholder communication"]
+  - group: "Engineering leadership"
+    plain: "Building teams and the way they work."
+    items: ["Hiring", "Technical direction", "Budget management", "Mentoring", "Product planning"]
+  - group: "Back-end & distributed systems"
+    plain: "The engine of the product: fast, reliable, scalable."
+    items: ["Elixir", "Phoenix", "LiveView", "Ruby on Rails", "Clojure", "Java", "PostgreSQL", "Elasticsearch", "CockroachDB"]
+  - group: "Cloud & infrastructure"
+    plain: "Running it all securely and cost-effectively."
+    items: ["AWS", "Google Cloud", "Terraform / OpenTofu", "Docker", "Kubernetes"]
+  - group: "Security & compliance"
+    plain: "Earning trust in regulated industries."
+    items: ["HIPAA", "SOC 2", "PCI DSS", "SOC 1"]
 
-testimonials:
-  - quote: "Replace with a short quote from a former manager, colleague or client."
-    name: "Name"
-    role: "Role, Company"
+facts:
+  - label: "Education"
+    value: "Master's in Engineering, Network & Information Systems, ENSEIRB-MATMECA (Bordeaux, 2012)"
+  - label: "Programming since"
+    value: "2008"
+  - label: "Favorite stack"
+    value: "Elixir, Phoenix and LiveView"
+  - label: "Open source"
+    value: "github.com/GRoguelon"
+    url: "https://github.com/GRoguelon"
+  - label: "Hackathon"
+    value: "3 category wins with Bobby, a commute companion app (2014)"
+
+# Hidden for now: uncomment to show the "What people say" section.
+# testimonials:
+#   - quote: "Replace with a short quote from a former manager, colleague or client."
+#     name: "Name"
+#     role: "Role, Company"
 
 contact:
   title: "Let's work together"
-  text: "Whether you're hiring, starting a project, or just want to exchange ideas, drop me a message. I usually reply within a day or two."
+  text: "Whether you're hiring, starting a project, or want to talk about engineering leadership, Elixir or scaling a platform, drop me a message. I usually reply within a day or two."
 ---
 
-<!-- Your story, in Markdown. 2–3 short paragraphs is plenty. -->
+I wrote my first program about 18 years ago, and turned that passion into a career in 2012 after a Master's in Engineering, specializing in networks and information systems, at ENSEIRB-MATMECA in Bordeaux, France.
 
-I started programming because… (replace with how you got into the field — people remember stories more than job titles).
+I started in Bordeaux building mobile backends, ad tech and big-data systems. In 2017 I moved to Mexico City, where I joined a fintech serving the largest U.S. banks and grew from senior engineer to CTO, then helped Nubank launch in Mexico. Since 2020, I've been the CTO of CoreCare, where I built the platform and the engineering team from scratch.
 
-Today I focus on… (what you love working on and why it matters to the people who use it).
+What I enjoy most is turning complex problems into clean, simple solutions, and building teams that do the same. My language of choice is Elixir, and I maintain open-source libraries for it [on GitHub](https://github.com/GRoguelon).
 
-Outside of work, I… (one human detail makes you approachable).
+A fun fact: back in 2014, Bobby, a side project of mine that combined more than 50 open-data sources into a commute companion, won three categories at a hackathon.

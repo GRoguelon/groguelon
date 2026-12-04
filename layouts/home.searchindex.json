@@ -6,6 +6,7 @@
   {{- with .Params.hero }}{{ $extra = $extra | append (.headline | default "") (.lead | default "") }}{{ end -}}
   {{- range .Params.services }}{{ $extra = $extra | append .title .text }}{{ end -}}
   {{- range .Params.experience }}{{ $extra = $extra | append .role .company (.summary | default "") (delimit (.achievements | default slice) " ") }}{{ end -}}
+  {{- range .Params.facts }}{{ $extra = $extra | append .label .value }}{{ end -}}
   {{- range .Params.skills }}{{ $extra = $extra | append .group (.plain | default "") (delimit (.items | default slice) " ") }}{{ end -}}
   {{- $text := printf "%s %s" (delimit $extra " ") .Plain | replaceRE `\s+` " " | strings.TrimSpace -}}
   {{- $item := dict

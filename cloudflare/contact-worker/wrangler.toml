@@ -2,24 +2,25 @@ name = "contact-form"
 main = "src/index.js"
 compatibility_date = "2025-06-01"
 
+# Served at https://contact-form.geoffrey-bb7.workers.dev (the form's endpoint).
+workers_dev = true
+# No per-version preview URLs: only the deployed version should accept messages.
+preview_urls = false
+
 # Public settings (safe to commit). Your own address is NOT here: it is the
 # TO_ADDRESS secret, set with `npx wrangler secret put TO_ADDRESS`.
 [vars]
 # Sites allowed to post to this Worker (comma-separated, exact origins).
 ALLOWED_ORIGINS = "https://groguelon.fr,https://www.groguelon.fr,http://localhost:1313"
-# Sender shown in your inbox. Must be an address on your domain
-# (Email Routing: a domain on Cloudflare with Email Routing enabled;
-#  Resend: a domain verified in Resend).
+# Sender shown in your inbox. Must be on a domain verified in Resend
+# (DNS records added at DNSimple).
 FROM_ADDRESS = "contact@groguelon.fr"
 FROM_NAME = "Website contact form"
 # Must match `honeypot` in hugo.toml [params.contact_form].
 HONEYPOT_FIELD = "_gotcha"
 
-# Cloudflare Email Routing. Remove this block if you use Resend instead.
-# No destination is pinned here (that would publish your address); the Worker
-# sends to TO_ADDRESS, which must be a verified destination in Email Routing.
-[[send_email]]
-name = "EMAIL"
+# Email is sent through Resend (RESEND_API_KEY secret). groguelon.fr's DNS stays
+# at DNSimple; Cloudflare Email Routing would require Cloudflare DNS.
 
 [observability]
 enabled = true

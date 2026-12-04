@@ -2,7 +2,7 @@
 title: Privacidad
 description: "Sin cookies, sin rastreo y sin analítica. Cómo este sitio trata tus datos, incluidos los mensajes enviados por el formulario de contacto."
 lastmod: 2026-12-04
-source_hash: af4807faa48f
+source_hash: cc93ad0e3858
 machine_translated: true
 ---
 
@@ -27,7 +27,8 @@ Geoffrey Roguelon, autor de este sitio, es el responsable de tus datos. Puedes c
 - **Para qué:** únicamente para leer tu mensaje y responderte. Nunca lo uso con fines de marketing ni lo comparto o vendo.
 - **Base legal:** tu consentimiento, otorgado al enviar el mensaje (RGPD, art. 6.1.a).
 - **Quién lo trata por mi cuenta:**
-  - **Cloudflare, Inc.** recibe el formulario y lo reenvía por correo (Cloudflare Workers y Email Routing);
+  - **Cloudflare, Inc.** recibe el formulario (Cloudflare Workers);
+  - **Resend, Inc.** me lo envía por correo;
   - **Google LLC** guarda el mensaje en mi bandeja de Gmail.
 - **Cuánto tiempo:** los mensajes se eliminan 12 meses después de nuestro último intercambio, o antes si lo solicitas.
 

@@ -1,90 +1,131 @@
 ---
 title: À propos
 layout: about
-description: "Ingénieur logiciel qui transforme des problèmes complexes en produits fiables. Découvrez ce que je fais, comment je travaille et comment me contacter."
-source_hash: 0f36720edd2a
-machine_translated: true   # affiche un bandeau « traduit avec l'aide de l'IA » ; passez à false après relecture
+description: "CTO et ingénieur logiciel, plus de 13 ans à bâtir des plateformes évolutives et des équipes techniques dans la santé et la fintech. Passionné d'Elixir."
+source_hash: 24212182c68a
+machine_translated: true   # affiche un bandeau « traduit avec l'aide de l'IA » ; passez à false après relecture
 
-# ─────────────────────────────────────────────────────────────────────────────
-# TOUT CE QUI SUIT EST UN TEXTE D'EXEMPLE. Remplacez-le par votre véritable histoire.
-# Conseil : écrivez pour une personne curieuse qui n'est pas ingénieur. Commencez
-# par les résultats (ce qui a changé pour l'entreprise ou les utilisateurs), puis
-# mentionnez la technologie comme détail complémentaire.
-# ─────────────────────────────────────────────────────────────────────────────
+# Écrit pour les recruteurs et les non-ingénieurs : les résultats d'abord, la technologie ensuite.
 
 hero:
   eyebrow: "Bonjour, je suis Geoffrey 👋"
-  headline: "Je conçois des logiciels sur lesquels les entreprises peuvent compter."
-  lead: "Je suis ingénieur logiciel. J'aide les équipes à transformer leurs idées en produits qui fonctionnent, qui passent à l'échelle et qui restent faciles à faire évoluer. Pour moi, une communication claire compte autant qu'un code propre."
-  availability: "Ouvert à de nouvelles opportunités"   # supprimez cette ligne pour masquer le badge
-  # photo: "/images/geoffrey.jpg"            # placez le fichier dans static/images/
-  # cv: "/files/geoffrey-roguelon-cv.pdf"    # placez le fichier dans static/files/
+  headline: "Je construis des plateformes fiables, et les équipes qui les font vivre."
+  lead: "Je suis CTO et ingénieur logiciel, avec plus de 13 ans d'expérience. J'ai fait passer une plateforme de santé à l'échelle de millions de dossiers, conçu des API pour les plus grandes banques américaines et fait grandir des équipes techniques de quelques personnes à plusieurs dizaines, tout en gardant les mains dans le code."
+  # availability: "Ouvert à de nouvelles opportunités"   # décommentez pour afficher le badge vert
+  # photo: "/images/geoffrey.jpg"              # placez le fichier dans static/images/
+  # cv: "/files/geoffrey-roguelon-cv.pdf"      # placez le fichier dans static/files/
 
 highlights:
-  - value: "10+"
-    label: "années à développer des logiciels"
-  - value: "X"
-    label: "produits mis en production"
-  - value: "X"
-    label: "ingénieurs accompagnés"
-  - value: "X %"
-    label: "un résultat dont vous êtes fier"
+  - value: "13+"
+    label: "années d'ingénierie logicielle professionnelle"
+  - value: "2×"
+    label: "CTO, dans la santé et la fintech"
+  - value: "20"
+    label: "ingénieurs dirigés au sein d'un même département"
+  - value: "Des millions"
+    label: "de dossiers sur une plateforme que j'ai bâtie dès le premier jour"
 
-services_intro: "Concrètement, voici comment j'aide les équipes avec lesquelles je travaille."
+services_intro: "Concrètement, voici comment j'aide les entreprises."
 services:
-  - title: "Construire des produits de A à Z"
-    text: "De la première idée jusqu'au produit entre les mains des utilisateurs : je conçois, développe et lance des applications web."
-    example: "À remplacer par un vrai projet et son impact."
-  - title: "Rendre les systèmes fiables et rapides"
-    text: "Je m'assure que le logiciel continue de fonctionner quand c'est le plus important : quand le trafic augmente, quand quelque chose casse, quand l'équipe change."
-    example: "À remplacer par une vraie amélioration (ex. : temps de chargement divisé par deux)."
-  - title: "Intégrer l'IA dans de vrais produits"
-    text: "J'aide les équipes à identifier où l'IA apporte une vraie valeur, puis à l'intégrer de façon sûre, utile et maintenable."
-    example: "À remplacer par une vraie fonctionnalité d'IA que vous avez livrée."
-  - title: "Diriger et faire grandir des équipes"
-    text: "J'accompagne les ingénieurs, je fixe la direction technique et j'aide les équipes à livrer plus vite sans rogner sur la qualité."
-    example: "À remplacer par un vrai résultat de leadership."
+  - title: "Bâtir des plateformes qui passent à l'échelle"
+    text: "Je conçois et développe des logiciels qui restent rapides et fiables à mesure que l'entreprise grandit, de la première ligne de code jusqu'aux données de millions d'utilisateurs."
+    example: "Chez CoreCare, j'ai construit la plateforme dès le premier jour et l'ai fait passer à des millions de dossiers de résidents, avec des temps de réponse inférieurs à une seconde malgré une croissance exponentielle."
+  - title: "Constituer et diriger des équipes techniques"
+    text: "Je recrute, structure et dirige des équipes d'ingénieurs, je fixe la direction technique et je pilote les budgets pour que l'équipe livre ce dont l'entreprise a besoin."
+    example: "J'ai constitué l'équipe technique de 15 personnes de CoreCare, dirigé un département de 20 ingénieurs chez Arcus et aidé Nubank Mexique à passer de quelques ingénieurs à plusieurs dizaines."
+  - title: "Livrer en toute sécurité dans les secteurs réglementés"
+    text: "La santé et la finance exigent sécurité et confiance. J'intègre la conformité au produit dès le départ, au lieu de la greffer après coup."
+    example: "Conformité HIPAA et certification SOC 2 chez CoreCare ; PCI DSS niveau 1 et SOC 1 chez Arcus."
+  - title: "Connecter des systèmes complexes"
+    text: "Je fais dialoguer les produits avec les systèmes dont ils dépendent (banques, réseaux de paiement, dossiers médicaux), de manière fiable et à grande échelle."
+    example: "Intégrations avec des systèmes de dossiers médicaux, Medicaid et Medicare dans plusieurs États américains, le réseau de paiement de factures de Mastercard, et plus de 30 000 intégrations de données."
 
 experience:
-  - period: "2022 — Aujourd'hui"
-    role: "Ingénieur logiciel senior"
-    company: "Nom de l'entreprise"
-    summary: "Une phrase sur l'activité de l'entreprise et la raison de votre recrutement."
+  - period: "2020 — Aujourd'hui"
+    role: "CTO"
+    company: "CoreCare · Télétravail"
+    summary: "Logiciel de santé pour les établissements de soins américains. Je dirige l'ingénierie depuis le premier jour."
     achievements:
-      - "Une réalisation orientée résultat, idéalement chiffrée."
-      - "Une autre réalisation qu'un recruteur pourrait répéter d'une traite."
-  - period: "2018 — 2022"
+      - "Conçu la plateforme de zéro et l'ai fait passer à des millions de dossiers de résidents, avec des données exactes en temps réel."
+      - "Connecté la plateforme aux systèmes de dossiers médicaux électroniques et aux organismes Medicaid et Medicare de plusieurs États américains."
+      - "Obtenu la certification SOC 2 et la conformité HIPAA grâce à de solides pratiques de sécurité des données et d'audit."
+      - "Constitué et dirige une équipe technique de 15 personnes, avec la responsabilité du recrutement, de la direction technique et du budget."
+      - "Maintenu des temps de réponse inférieurs à une seconde malgré une croissance exponentielle du nombre d'utilisateurs."
+  - period: "2019 — 2020"
+    role: "Engineering Manager"
+    company: "Nubank Mexique · Mexico"
+    summary: "Le lancement de la banque en ligne au Mexique. Nubank est ensuite entrée en Bourse."
+    achievements:
+      - "Contribué à faire passer l'équipe technique de quelques ingénieurs à plusieurs dizaines, en pilotant le recrutement international et l'intégration avec les équipes brésiliennes."
+      - "Adapté des produits brésiliens existants au marché mexicain, puis les ai lancés."
+      - "Maîtrisé les coûts cloud au fil des lancements successifs, en collaboration avec AWS."
+  - period: "2017 — 2019"
+    role: "Ingénieur senior → VP of Engineering → CTO"
+    company: "Arcus (rachetée par Mastercard) · Mexico"
+    summary: "Technologie de paiement pour les banques américaines. Deux promotions en deux ans."
+    achievements:
+      - "En tant que CTO, dirigé un département de 20 ingénieurs développant des API qui traitent des millions de requêtes par mois, tout en maintenant des coûts bas et des marges élevées."
+      - "Conçu l'architecture de l'API xChange, destinée aux cinq plus grandes banques américaines, et rencontré ces banques sur les sujets d'avant-vente technique, de conformité et de réussite client."
+      - "Participé à l'obtention des conformités PCI DSS niveau 1 et SOC 1."
+      - "Intégré le réseau de paiement de factures de Mastercard (jusqu'à 10 000 transactions par jour) et livré plus de 30 000 intégrations de données."
+  - period: "2015 — 2016"
+    role: "Ingénieur logiciel → Ingénieur logiciel senior"
+    company: "Ezakus & NP6 · Bordeaux, France"
+    summary: "Ad tech et logiciels marketing. Ezakus a été rachetée par NP6."
+    achievements:
+      - "Dirigé une équipe de 3 ingénieurs pour construire une plateforme événementielle envoyant 15 millions d'e-mails par jour."
+      - "Développé un système d'enchères publicitaires répondant à Google Ad Exchange en moins de 50 millisecondes."
+      - "Maintenu une plateforme big data traitant plus de 40 To de données par mois."
+      - "Migré l'infrastructure vers Google Cloud et Kubernetes pour réduire les coûts."
+  - period: "2012 — 2015"
     role: "Ingénieur logiciel"
-    company: "Nom de l'entreprise"
-    summary: "Une phrase sur le contexte."
+    company: "Snapp' · Bordeaux, France"
+    summary: "Studio d'applications mobiles."
     achievements:
-      - "Une réalisation orientée résultat."
+      - "Développé les API backend, les back-offices d'administration et les tableaux de bord d'engagement utilisateur des applications mobiles."
 
 skills:
-  - group: "Développement produit"
-    plain: "Transformer des besoins en logiciels fonctionnels et bien testés."
-    items: ["Elixir", "Phoenix", "LiveView", "PostgreSQL"]
-  - group: "IA et automatisation"
-    plain: "Utiliser l'IA là où elle aide vraiment les utilisateurs."
-    items: ["Intégration de LLM", "Conception de prompts", "Agents IA"]
-  - group: "Travail en équipe"
-    plain: "Ce qui fait vraiment réussir les projets."
-    items: ["Mentorat", "Rédaction technique", "Communication avec les parties prenantes"]
+  - group: "Direction technique"
+    plain: "Bâtir des équipes et leur façon de travailler."
+    items: ["Recrutement", "Direction technique", "Gestion budgétaire", "Mentorat", "Planification produit"]
+  - group: "Back-end et systèmes distribués"
+    plain: "Le moteur du produit : rapide, fiable, évolutif."
+    items: ["Elixir", "Phoenix", "LiveView", "Ruby on Rails", "Clojure", "Java", "PostgreSQL", "Elasticsearch", "CockroachDB"]
+  - group: "Cloud et infrastructure"
+    plain: "Faire tourner le tout de façon sûre et économique."
+    items: ["AWS", "Google Cloud", "Terraform / OpenTofu", "Docker", "Kubernetes"]
+  - group: "Sécurité et conformité"
+    plain: "Gagner la confiance dans les secteurs réglementés."
+    items: ["HIPAA", "SOC 2", "PCI DSS", "SOC 1"]
 
-testimonials:
-  - quote: "À remplacer par une courte citation d'un ancien manager, collègue ou client."
-    name: "Nom"
-    role: "Poste, Entreprise"
+facts:
+  - label: "Formation"
+    value: "Diplôme d'ingénieur, Réseaux et systèmes d'information, ENSEIRB-MATMECA (Bordeaux, 2012)"
+  - label: "Programme depuis"
+    value: "2008"
+  - label: "Stack préférée"
+    value: "Elixir, Phoenix et LiveView"
+  - label: "Open source"
+    value: "github.com/GRoguelon"
+    url: "https://github.com/GRoguelon"
+  - label: "Hackathon"
+    value: "3 catégories remportées avec Bobby, une application pour les trajets du quotidien (2014)"
+
+# Masqué pour le moment : décommentez pour afficher la section « Ce qu'on dit de moi ».
+# testimonials:
+#   - quote: "À remplacer par une courte citation d'un ancien manager, collègue ou client."
+#     name: "Nom"
+#     role: "Poste, Entreprise"
 
 contact:
   title: "Travaillons ensemble"
-  text: "Que vous recrutiez, lanciez un projet ou souhaitiez simplement échanger des idées, écrivez-moi. Je réponds généralement sous un ou deux jours."
+  text: "Que vous recrutiez, lanciez un projet ou souhaitiez parler de direction technique, d'Elixir ou de passage à l'échelle d'une plateforme, écrivez-moi. Je réponds généralement sous un ou deux jours."
 ---
 
-<!-- Votre histoire, en Markdown. Deux ou trois courts paragraphes suffisent. -->
+J'ai écrit mon premier programme il y a environ 18 ans, et j'ai fait de cette passion mon métier en 2012, après un diplôme d'ingénieur spécialisé en réseaux et systèmes d'information à l'ENSEIRB-MATMECA, à Bordeaux.
 
-J'ai commencé à programmer parce que… (à remplacer par la façon dont vous êtes entré dans le métier — on retient mieux une histoire qu'un intitulé de poste).
+J'ai débuté à Bordeaux en développant des backends mobiles, des solutions d'ad tech et des systèmes big data. En 2017, je suis parti m'installer à Mexico, où j'ai rejoint une fintech au service des plus grandes banques américaines et suis passé d'ingénieur senior à CTO, avant d'aider Nubank à se lancer au Mexique. Depuis 2020, je suis CTO de CoreCare, où j'ai bâti de zéro la plateforme et l'équipe technique.
 
-Aujourd'hui, je me concentre sur… (ce que vous aimez faire et pourquoi c'est important pour ceux qui utilisent votre travail).
+Ce que j'aime par-dessus tout, c'est transformer des problèmes complexes en solutions claires et simples, et bâtir des équipes qui en font autant. Mon langage de prédilection est Elixir, pour lequel je maintiens des bibliothèques open source [sur GitHub](https://github.com/GRoguelon).
 
-En dehors du travail, je… (un détail personnel vous rend plus accessible).
+Une anecdote : en 2014, Bobby, un projet personnel qui combinait plus de 50 sources de données ouvertes pour accompagner les trajets du quotidien, a remporté trois catégories lors d'un hackathon.

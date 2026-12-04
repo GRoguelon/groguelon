@@ -15,24 +15,24 @@ defaultContentLanguageInSubdir = false
     locale = 'en-US'
     weight = 1
     [languages.en.params]
-      tagline = 'Software Engineer'   # TODO: your headline, e.g. 'Senior Elixir Engineer'
-      description = 'Software engineer. I help teams build reliable products and ship them with confidence.'
+      tagline = 'CTO & Software Engineer'
+      description = 'CTO and software engineer. I build scalable platforms, and the engineering teams behind them.'
       linkedin = 'https://www.linkedin.com/in/geoffrey-roguelon-2857ab53/?locale=en-US'
   [languages.fr]
     label = 'Français'
     locale = 'fr-FR'
     weight = 2
     [languages.fr.params]
-      tagline = 'Ingénieur logiciel'
-      description = "Ingénieur logiciel. J'aide les équipes à concevoir des produits fiables et à les livrer en toute confiance."
+      tagline = 'CTO et ingénieur logiciel'
+      description = "CTO et ingénieur logiciel. Je conçois des plateformes qui passent à l'échelle, et les équipes qui les construisent."
       linkedin = 'https://www.linkedin.com/in/geoffrey-roguelon-2857ab53/?locale=fr-FR'
   [languages.es]
     label = 'Español (México)'
     locale = 'es-MX'
     weight = 3
     [languages.es.params]
-      tagline = 'Ingeniero de software'
-      description = 'Ingeniero de software. Ayudo a los equipos a crear productos fiables y a lanzarlos con confianza.'
+      tagline = 'CTO e ingeniero de software'
+      description = 'CTO e ingeniero de software. Construyo plataformas que escalan, y los equipos que las desarrollan.'
       linkedin = 'https://www.linkedin.com/in/geoffrey-roguelon-2857ab53/?locale=en-US'
 
 [params]
@@ -45,13 +45,10 @@ defaultContentLanguageInSubdir = false
   # entirely; visitors then use the contact form below.
   email = ''
 
-  # Contact form: messages go to a form service, which forwards them to your
-  # inbox. Your address never appears in the page.
-  #   Formspree:  action = 'https://formspree.io/f/<form-id>', honeypot = '_gotcha'
-  #   Web3Forms:  action = 'https://api.web3forms.com/submit', honeypot = 'botcheck',
-  #               and add  [params.contact_form.hidden] access_key = '<key>'
+  # Contact form: messages go to our Cloudflare Worker (cloudflare/contact-worker/),
+  # which emails them via Resend. Your address never appears in the page.
   [params.contact_form]
-    action = '' # TODO: URL of our Cloudflare Worker (planned, not built yet)
+    action = 'https://contact-form.geoffrey-bb7.workers.dev' # Cloudflare Worker: cloudflare/contact-worker/
     honeypot = '_gotcha'
 
 # Menu labels are translated through i18n/<lang>.toml using the identifier.

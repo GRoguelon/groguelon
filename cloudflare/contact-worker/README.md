@@ -12,6 +12,9 @@ Free: Workers' free plan covers far more than a personal site needs.
 
 ## Choose how the email is sent
 
+> **groguelon.fr uses Resend (Option B):** its DNS is managed by DNSimple, and Email Routing
+> requires Cloudflare DNS. `wrangler.toml` is already set up for Resend.
+
 | | **Cloudflare Email Routing** (default) | **Resend** |
 |---|---|---|
 | Requirement | Your domain uses Cloudflare DNS | Any domain (DNS records added at your registrar) |
@@ -19,7 +22,7 @@ Free: Workers' free plan covers far more than a personal site needs.
 | Cost | Free | Free tier |
 
 Pick Email Routing if your domain is (or will be) on Cloudflare; otherwise use Resend.
-The Worker uses Resend automatically when the `RESEND_API_KEY` secret exists.
+The Worker code currently sends with Resend only; Email Routing support was removed since this domain can't use it.
 
 > Cloudflare changes its dashboard regularly. If a menu below has moved, the
 > official docs are the reference: developers.cloudflare.com/email-routing and

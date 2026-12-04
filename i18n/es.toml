@@ -65,3 +65,5 @@ translation_note = 'Traducción'
 
 privacy = 'Privacidad'
 form_privacy_note = 'Tus datos solo se usan para responderte.'
+
+quick_facts = 'Datos rápidos'
