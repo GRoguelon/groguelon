@@ -34,6 +34,8 @@ theme_system = 'Theme: system (click for light)'
 theme_light = 'Theme: light (click for dark)'
 theme_dark = 'Theme: dark (click for system)'
 
+ai_assisted = 'An LLM assisted in writing this article.'
+ai_note = 'AI assistance'
 machine_translated = 'An LLM assisted in translating this page from English.'
 read_original = 'Read the original'
 

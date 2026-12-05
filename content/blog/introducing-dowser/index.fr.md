@@ -3,7 +3,7 @@ title: 'Dowser : des clients Elasticsearch et OpenSearch pour Elixir qui parlent
 date: 2026-12-04T12:30:00-06:00
 draft: false
 description: 'Deux clients Elixir pour Elasticsearch et OpenSearch fidèles aux noms de l''API officielle. Pour la recherche, les logs de LLM et le RAG, éprouvés en production.'
-source_hash: 4eeaebdbcf54
+source_hash: 2b3ffb4f5562
 machine_translated: true
 ---
 

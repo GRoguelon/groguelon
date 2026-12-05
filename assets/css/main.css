@@ -379,6 +379,7 @@ button { font: inherit; }
 }
 .notice svg { width: 1rem; height: 1rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .notice-wrap { margin-top: 3rem; }
+.notice + .notice { border-top: 0; padding-top: 0.5rem; }
 .notice-wrap + .site-footer { margin-top: 1.5rem; }
 .notice a { color: inherit; }
 .notice a:hover { color: var(--accent); }

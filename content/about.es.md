@@ -2,7 +2,7 @@
 title: Sobre mí
 layout: about
 description: "CTO e ingeniero de software con más de 13 años creando plataformas escalables y equipos de ingeniería en salud y fintech. Entusiasta de Elixir."
-source_hash: 24212182c68a
+source_hash: 750bdf33615b
 machine_translated: true   # muestra el aviso "traducido con ayuda de IA"; cámbialo a false después de revisarlo
 
 # Escrito para reclutadores y personas que no son ingenieros: primero los resultados, luego la tecnología.
@@ -90,7 +90,7 @@ skills:
     items: ["Contratación", "Dirección técnica", "Gestión de presupuestos", "Mentoría", "Planeación de producto"]
   - group: "Back-end y sistemas distribuidos"
     plain: "El motor del producto: rápido, confiable y escalable."
-    items: ["Elixir", "Phoenix", "LiveView", "Ruby on Rails", "Clojure", "Java", "PostgreSQL", "Elasticsearch", "CockroachDB"]
+    items: ["Elixir", "Phoenix", "LiveView", "Ruby on Rails", "Clojure", "Java", "Zig", "PostgreSQL", "Elasticsearch", "CockroachDB"]
   - group: "Nube e infraestructura"
     plain: "Operarlo todo de forma segura y rentable."
     items: ["AWS", "Google Cloud", "Terraform / OpenTofu", "Docker", "Kubernetes"]

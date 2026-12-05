@@ -10,9 +10,9 @@ claude_bin := env("CLAUDE_BIN", "/opt/homebrew/bin/claude")
 default:
     @just --list --unsorted
 
-# Run the local development server, drafts included (http://localhost:1313)
+# Run the local development server, drafts and future posts included (http://localhost:1313)
 serve:
-    hugo server --buildDrafts --disableFastRender --navigateToChanged
+    hugo server --buildDrafts --buildFuture --disableFastRender --navigateToChanged
 
 # Translate missing or outdated pages and UI strings into French and Spanish with Claude Code (--check: only report, fail if anything is missing)
 translate *flags:

@@ -1,15 +1,30 @@
-{{/* Shown on pages whose front matter has `machine_translated: true`. */}}
-{{ if .Params.machine_translated }}
-  {{ $original := "" }}
-  {{ $defaultLang := (index hugo.Sites 0).Language.Name }}
-  {{ range .AllTranslations }}
-    {{ if eq .Language.Name $defaultLang }}{{ $original = . }}{{ end }}
-  {{ end }}
-  <aside class="wrap notice-wrap" aria-label="{{ i18n "translation_note" }}">
-    <p class="notice">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h8M8 3v2M10 5c0 4-3 7-6 8M6 9c1 2 3 3.5 5 4M13 21l4-9 4 9M14.5 18h5"/></svg>
-      <span>{{ i18n "machine_translated" }}</span>
-      {{ with $original }}<a href="{{ .RelPermalink }}" hreflang="{{ .Language.Locale }}">{{ i18n "read_original" }}</a>{{ end }}
-    </p>
+{{/*
+  Notices shown above the footer:
+  - `ai_assisted: true` (set on the original article; translations inherit it):
+    the article was written with the assistance of an LLM.
+  - `machine_translated: true`: the page was translated with the assistance of an LLM.
+*/}}
+{{ $defaultLang := (index hugo.Sites 0).Language.Name }}
+{{ $original := "" }}
+{{ range .AllTranslations }}
+  {{ if eq .Language.Name $defaultLang }}{{ $original = . }}{{ end }}
+{{ end }}
+{{ $assisted := or .Params.ai_assisted (and $original $original.Params.ai_assisted) }}
+{{ $translated := and .Params.machine_translated (ne .Language.Name $defaultLang) }}
+{{ if or $assisted $translated }}
+  <aside class="wrap notice-wrap" aria-label="{{ i18n "ai_note" }}">
+    {{ if $assisted }}
+      <p class="notice">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>
+        <span>{{ i18n "ai_assisted" }}</span>
+      </p>
+    {{ end }}
+    {{ if $translated }}
+      <p class="notice">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h8M8 3v2M10 5c0 4-3 7-6 8M6 9c1 2 3 3.5 5 4M13 21l4-9 4 9M14.5 18h5"/></svg>
+        <span>{{ i18n "machine_translated" }}</span>
+        {{ with $original }}<a href="{{ .RelPermalink }}" hreflang="{{ .Language.Locale }}">{{ i18n "read_original" }}</a>{{ end }}
+      </p>
+    {{ end }}
   </aside>
 {{ end }}

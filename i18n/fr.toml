@@ -34,6 +34,8 @@ theme_system = 'Thème : système (cliquer pour clair)'
 theme_light = 'Thème : clair (cliquer pour sombre)'
 theme_dark = 'Thème : sombre (cliquer pour système)'
 
+ai_assisted = "Cet article a été rédigé avec l'assistance d'un LLM."
+ai_note = 'Assistance IA'
 machine_translated = "La traduction de cette page depuis l'anglais a été réalisée avec l'assistance d'un LLM."
 read_original = "Lire l'original"
 

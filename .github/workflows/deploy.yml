@@ -1,9 +1,12 @@
-# Build the Hugo site and deploy it to GitHub Pages on every push to main.
+# Build the Hugo site and deploy it to GitHub Pages on every push to main, and daily for scheduled posts.
 name: Deploy to GitHub Pages
 
 on:
   push:
     branches: [main]
+  # Daily rebuild, so posts dated in the future go live on their date.
+  schedule:
+    - cron: '0 13 * * *'   # 13:00 UTC (07:00 in Mexico City)
   workflow_dispatch:
 
 permissions:

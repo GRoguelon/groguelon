@@ -88,7 +88,7 @@ skills:
     items: ["Hiring", "Technical direction", "Budget management", "Mentoring", "Product planning"]
   - group: "Back-end & distributed systems"
     plain: "The engine of the product: fast, reliable, scalable."
-    items: ["Elixir", "Phoenix", "LiveView", "Ruby on Rails", "Clojure", "Java", "PostgreSQL", "Elasticsearch", "CockroachDB"]
+    items: ["Elixir", "Phoenix", "LiveView", "Ruby on Rails", "Clojure", "Java", "Zig", "PostgreSQL", "Elasticsearch", "CockroachDB"]
   - group: "Cloud & infrastructure"
     plain: "Running it all securely and cost-effectively."
     items: ["AWS", "Google Cloud", "Terraform / OpenTofu", "Docker", "Kubernetes"]

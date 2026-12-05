@@ -2,7 +2,7 @@
 title: À propos
 layout: about
 description: "CTO et ingénieur logiciel, plus de 13 ans à bâtir des plateformes évolutives et des équipes techniques dans la santé et la fintech. Passionné d'Elixir."
-source_hash: 24212182c68a
+source_hash: 750bdf33615b
 machine_translated: true   # affiche un bandeau « traduit avec l'aide de l'IA » ; passez à false après relecture
 
 # Écrit pour les recruteurs et les non-ingénieurs : les résultats d'abord, la technologie ensuite.
@@ -90,7 +90,7 @@ skills:
     items: ["Recrutement", "Direction technique", "Gestion budgétaire", "Mentorat", "Planification produit"]
   - group: "Back-end et systèmes distribués"
     plain: "Le moteur du produit : rapide, fiable, évolutif."
-    items: ["Elixir", "Phoenix", "LiveView", "Ruby on Rails", "Clojure", "Java", "PostgreSQL", "Elasticsearch", "CockroachDB"]
+    items: ["Elixir", "Phoenix", "LiveView", "Ruby on Rails", "Clojure", "Java", "Zig", "PostgreSQL", "Elasticsearch", "CockroachDB"]
   - group: "Cloud et infrastructure"
     plain: "Faire tourner le tout de façon sûre et économique."
     items: ["AWS", "Google Cloud", "Terraform / OpenTofu", "Docker", "Kubernetes"]
