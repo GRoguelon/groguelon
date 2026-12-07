@@ -1,20 +1,20 @@
 ---
 title: About me
 layout: about
-description: "CTO and software engineer with 13+ years building scalable platforms and engineering teams in healthcare and fintech. Elixir enthusiast."
+description: "CTO and software engineer with 14+ years building scalable platforms and engineering teams in healthcare and fintech. Elixir enthusiast."
 
 # Written for recruiters and non-engineers: outcomes first, technology second.
 
 hero:
   eyebrow: "Hi, I'm Geoffrey 👋"
   headline: "I build reliable platforms, and the teams behind them."
-  lead: "I'm a CTO and software engineer with 13+ years of experience. I've scaled a healthcare platform to millions of records, built APIs for the largest U.S. banks, and grown engineering teams from a handful of people to dozens, while staying hands-on with the code."
+  lead: "I'm a CTO and software engineer with 14+ years of experience. I've scaled a healthcare platform to millions of records, built APIs for the largest U.S. banks, and grown engineering teams from a handful of people to dozens, while staying hands-on with the code."
   # availability: "Open to new opportunities"   # uncomment to show the green badge
   # photo: "/images/geoffrey.jpg"              # put the file in static/images/
   cv: "/files/Geoffrey_Roguelon.pdf"
 
 highlights:
-  - value: "13+"
+  - value: "14+"
     label: "years of professional software engineering"
   - value: "2×"
     label: "CTO, in healthcare and fintech"
@@ -40,13 +40,15 @@ services:
 
 experience:
   - period: "2020 — Present"
-    role: "CTO"
+    role: "CTO & Co-Founder"
     company: "CoreCare · Remote"
-    summary: "Healthcare software for U.S. care providers. I've led engineering since day one."
+    summary: "Healthcare software for U.S. care providers. I co-founded the company and have led engineering since day one."
     achievements:
       - "Designed and scaled the platform from scratch to millions of resident records, with real-time data accuracy."
+      - "Led the introduction of AI features and agentic workflows that automate document processing and claims preparation, on a HIPAA-compliant data foundation."
       - "Connected it to electronic health record systems, Medicaid and Medicare providers across several U.S. states."
       - "Achieved SOC 2 certification and HIPAA compliance with strong data security and audit practices."
+      - "Led delivery of the resident management dashboard, improving care coordination and claims approval rates."
       - "Built and lead a 15-person engineering team, owning hiring, technical direction and budget."
       - "Kept response times under one second despite exponential user growth."
   - period: "2019 — 2020"
@@ -55,7 +57,7 @@ experience:
     summary: "The digital bank's launch in Mexico. Nubank later went public."
     achievements:
       - "Helped grow the engineering team from a few engineers to several dozen, leading international hiring and onboarding with the Brazilian teams."
-      - "Adapted existing Brazilian products to the Mexican market and launched them."
+      - "Adapted existing Brazilian products to the Mexican market and launched them, working with Product on estimation, planning and delivery."
       - "Kept cloud costs under control across successive launches, working with AWS."
   - period: "2017 — 2019"
     role: "Senior Engineer → VP of Engineering → CTO"
@@ -64,7 +66,7 @@ experience:
     achievements:
       - "As CTO, led a 20-engineer department building APIs that handle millions of requests per month, while keeping costs low and margins high."
       - "Architected the xChange API, built to serve the five largest U.S. banks, and met with those banks on sales engineering, compliance and customer success."
-      - "Took part in achieving PCI DSS Level 1 and SOC 1 compliance."
+      - "As VP of Engineering, led a team of 6 and drove PCI DSS Level 1 and SOC 1 compliance."
       - "Integrated Mastercard's bill-payment network (up to 10,000 transactions per day) and delivered over 30,000 data integrations."
   - period: "2015 — 2016"
     role: "Software Engineer → Senior Software Engineer"
@@ -73,8 +75,9 @@ experience:
     achievements:
       - "Led a team of 3 engineers building an event platform that sends 15 million emails per day."
       - "Built an ad bidding system answering Google Ad Exchange in under 50 milliseconds."
-      - "Maintained a big-data platform processing over 40 TB of data per month."
-      - "Migrated the infrastructure to Google Cloud and Kubernetes to reduce costs."
+      - "Ran a big-data platform ingesting over 40 TB of data per month, with reporting of up to 35 GB of metrics per customer."
+      - "Integrated the Ezakus data management platform into NP6's products."
+      - "Migrated a Microsoft-based infrastructure to Google Cloud and Kubernetes to reduce costs."
   - period: "2012 — 2015"
     role: "Software Engineer"
     company: "Snapp' · Bordeaux, France"
@@ -83,22 +86,25 @@ experience:
       - "Built the backend APIs, admin back-offices and user engagement dashboards behind mobile apps."
 
 skills:
+  - group: "AI & Agentic Systems"
+    plain: "Putting AI to work in real products, reliably."
+    items: ["LLM applications", "Agentic workflows", "Tool calling & MCP", "RAG & semantic search", "Claude & OpenAI APIs", "Claude Code"]
   - group: "Engineering leadership"
     plain: "Building teams and the way they work."
     items: ["Hiring", "Technical direction", "Budget management", "Mentoring", "Product planning"]
   - group: "Back-end & distributed systems"
     plain: "The engine of the product: fast, reliable, scalable."
-    items: ["Elixir", "Phoenix", "LiveView", "Ruby on Rails", "Clojure", "Java", "Zig", "PostgreSQL", "Elasticsearch", "CockroachDB"]
+    items: ["Elixir", "Phoenix", "LiveView", "Oban", "Ruby on Rails", "TypeScript", "Clojure", "Java", "Zig", "PostgreSQL", "Elasticsearch", "CockroachDB", "Redis"]
   - group: "Cloud & infrastructure"
     plain: "Running it all securely and cost-effectively."
-    items: ["AWS", "Google Cloud", "Terraform / OpenTofu", "Docker", "Kubernetes"]
+    items: ["AWS", "Google Cloud", "Terraform / OpenTofu", "Docker", "Kubernetes", "CI/CD"]
   - group: "Security & compliance"
     plain: "Earning trust in regulated industries."
     items: ["HIPAA", "SOC 2", "PCI DSS", "SOC 1"]
 
 facts:
   - label: "Education"
-    value: "Master's in Engineering, Network & Information Systems, ENSEIRB-MATMECA (Bordeaux, 2012)"
+    value: "Master's in Engineering, Networks & Information Systems, ENSEIRB-MATMECA (Bordeaux, 2012)"
   - label: "Programming since"
     value: "2008"
   - label: "Favorite stack"
@@ -126,7 +132,7 @@ contact:
 
 I wrote my first program about 18 years ago, and turned that passion into a career in 2012 after a Master's in Engineering, specializing in networks and information systems, at ENSEIRB-MATMECA in Bordeaux, France.
 
-I started in Bordeaux building mobile backends, ad tech and big-data systems. In 2017 I moved to Mexico City, where I joined a fintech serving the largest U.S. banks and grew from senior engineer to CTO, then helped Nubank launch in Mexico. Since 2020, I've been the CTO of CoreCare, where I built the platform and the engineering team from scratch.
+I started in Bordeaux building mobile backends, ad tech and big-data systems. In 2017 I moved to Mexico City, where I joined a fintech serving the largest U.S. banks and grew from senior engineer to CTO, then helped Nubank launch in Mexico. Since 2020, I've been the co-founder and CTO of CoreCare, where I built the platform and the engineering team from scratch.
 
 What I enjoy most is turning complex problems into clean, simple solutions, and building teams that do the same. My language of choice is Elixir, and I maintain open-source libraries for it [on GitHub](https://github.com/GRoguelon).
 

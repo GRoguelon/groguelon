@@ -1,8 +1,8 @@
 ---
 title: Sobre mí
 layout: about
-description: "CTO e ingeniero de software con más de 13 años creando plataformas escalables y equipos de ingeniería en salud y fintech. Entusiasta de Elixir."
-source_hash: 8db06373a59b
+description: "CTO e ingeniero de software con más de 14 años creando plataformas escalables y equipos de ingeniería en salud y fintech. Entusiasta de Elixir."
+source_hash: d53af6a13682
 machine_translated: true   # muestra el aviso "traducido con ayuda de IA"; cámbialo a false después de revisarlo
 
 # Escrito para reclutadores y personas que no son ingenieros: primero los resultados, luego la tecnología.
@@ -10,13 +10,13 @@ machine_translated: true   # muestra el aviso "traducido con ayuda de IA"; cámb
 hero:
   eyebrow: "Hola, soy Geoffrey 👋"
   headline: "Construyo plataformas confiables, y los equipos que las hacen posibles."
-  lead: "Soy CTO e ingeniero de software con más de 13 años de experiencia. He escalado una plataforma de salud a millones de registros, he creado APIs para los bancos más grandes de Estados Unidos y he hecho crecer equipos de ingeniería de unas cuantas personas a decenas, sin dejar de programar."
+  lead: "Soy CTO e ingeniero de software con más de 14 años de experiencia. He escalado una plataforma de salud a millones de registros, he creado APIs para los bancos más grandes de Estados Unidos y he hecho crecer equipos de ingeniería de unas cuantas personas a decenas, sin dejar de programar."
   # availability: "Abierto a nuevas oportunidades"   # descomenta para mostrar la insignia verde
   # photo: "/images/geoffrey.jpg"              # coloca el archivo en static/images/
   cv: "/files/Geoffrey_Roguelon.pdf"
 
 highlights:
-  - value: "13+"
+  - value: "14+"
     label: "años de experiencia profesional en ingeniería de software"
   - value: "2×"
     label: "CTO, en salud y fintech"
@@ -42,13 +42,15 @@ services:
 
 experience:
   - period: "2020 — Actualidad"
-    role: "CTO"
+    role: "CTO y cofundador"
     company: "CoreCare · Remoto"
-    summary: "Software de salud para proveedores de cuidados en EE. UU. Lidero la ingeniería desde el primer día."
+    summary: "Software de salud para proveedores de cuidados en EE. UU. Cofundé la empresa y lidero la ingeniería desde el primer día."
     achievements:
       - "Diseñé la plataforma desde cero y la escalé a millones de registros de residentes, con datos precisos en tiempo real."
+      - "Lideré la incorporación de funciones de IA y flujos de trabajo agénticos que automatizan el procesamiento de documentos y la preparación de reclamaciones, sobre una infraestructura de datos que cumple con HIPAA."
       - "La conecté con sistemas de expedientes clínicos electrónicos y con proveedores de Medicaid y Medicare en varios estados de EE. UU."
       - "Obtuve la certificación SOC 2 y el cumplimiento de HIPAA con sólidas prácticas de seguridad de datos y auditoría."
+      - "Lideré la entrega del panel de gestión de residentes, lo que mejoró la coordinación de la atención y las tasas de aprobación de reclamaciones."
       - "Formé y lidero un equipo de ingeniería de 15 personas, a cargo de la contratación, la dirección técnica y el presupuesto."
       - "Mantuve tiempos de respuesta de menos de un segundo a pesar del crecimiento exponencial de usuarios."
   - period: "2019 — 2020"
@@ -57,7 +59,7 @@ experience:
     summary: "El lanzamiento del banco digital en México. Más tarde, Nubank salió a bolsa."
     achievements:
       - "Ayudé a hacer crecer el equipo de ingeniería de unos cuantos ingenieros a varias decenas, liderando la contratación internacional y el onboarding con los equipos de Brasil."
-      - "Adapté productos brasileños existentes al mercado mexicano y los lancé."
+      - "Adapté productos brasileños existentes al mercado mexicano y los lancé, trabajando con el equipo de Producto en la estimación, la planeación y la entrega."
       - "Mantuve bajo control los costos de la nube a lo largo de lanzamientos sucesivos, trabajando con AWS."
   - period: "2017 — 2019"
     role: "Ingeniero sénior → VP of Engineering → CTO"
@@ -66,7 +68,7 @@ experience:
     achievements:
       - "Como CTO, lideré un departamento de 20 ingenieros que desarrollaba APIs que procesan millones de solicitudes al mes, manteniendo costos bajos y márgenes altos."
       - "Diseñé la arquitectura de la API xChange, creada para atender a los cinco bancos más grandes de EE. UU., y me reuní con esos bancos para temas de preventa técnica, cumplimiento y éxito del cliente."
-      - "Participé en la obtención del cumplimiento de PCI DSS Nivel 1 y SOC 1."
+      - "Como VP of Engineering, lideré un equipo de 6 personas e impulsé el cumplimiento de PCI DSS Nivel 1 y SOC 1."
       - "Integré la red de pago de facturas de Mastercard (hasta 10,000 transacciones al día) y entregué más de 30,000 integraciones de datos."
   - period: "2015 — 2016"
     role: "Ingeniero de software → Ingeniero de software sénior"
@@ -75,8 +77,9 @@ experience:
     achievements:
       - "Lideré un equipo de 3 ingenieros que construyó una plataforma de eventos que envía 15 millones de correos al día."
       - "Desarrollé un sistema de pujas publicitarias que responde a Google Ad Exchange en menos de 50 milisegundos."
-      - "Mantuve una plataforma de big data que procesa más de 40 TB de datos al mes."
-      - "Migré la infraestructura a Google Cloud y Kubernetes para reducir costos."
+      - "Operé una plataforma de big data que ingiere más de 40 TB de datos al mes, con reportes de hasta 35 GB de métricas por cliente."
+      - "Integré la plataforma de gestión de datos (DMP) de Ezakus en los productos de NP6."
+      - "Migré una infraestructura basada en Microsoft a Google Cloud y Kubernetes para reducir costos."
   - period: "2012 — 2015"
     role: "Ingeniero de software"
     company: "Snapp' · Burdeos, Francia"
@@ -85,15 +88,18 @@ experience:
       - "Desarrollé las APIs de backend, los paneles de administración y los dashboards de engagement de usuarios detrás de apps móviles."
 
 skills:
+  - group: "IA y sistemas agénticos"
+    plain: "Poner la IA a trabajar en productos reales, de forma confiable."
+    items: ["Aplicaciones con LLM", "Flujos de trabajo agénticos", "Tool calling y MCP", "RAG y búsqueda semántica", "APIs de Claude y OpenAI", "Claude Code"]
   - group: "Liderazgo de ingeniería"
     plain: "Formar equipos y definir cómo trabajan."
     items: ["Contratación", "Dirección técnica", "Gestión de presupuestos", "Mentoría", "Planeación de producto"]
   - group: "Back-end y sistemas distribuidos"
     plain: "El motor del producto: rápido, confiable y escalable."
-    items: ["Elixir", "Phoenix", "LiveView", "Ruby on Rails", "Clojure", "Java", "Zig", "PostgreSQL", "Elasticsearch", "CockroachDB"]
+    items: ["Elixir", "Phoenix", "LiveView", "Oban", "Ruby on Rails", "TypeScript", "Clojure", "Java", "Zig", "PostgreSQL", "Elasticsearch", "CockroachDB", "Redis"]
   - group: "Nube e infraestructura"
     plain: "Operarlo todo de forma segura y rentable."
-    items: ["AWS", "Google Cloud", "Terraform / OpenTofu", "Docker", "Kubernetes"]
+    items: ["AWS", "Google Cloud", "Terraform / OpenTofu", "Docker", "Kubernetes", "CI/CD"]
   - group: "Seguridad y cumplimiento"
     plain: "Ganarse la confianza en industrias reguladas."
     items: ["HIPAA", "SOC 2", "PCI DSS", "SOC 1"]
@@ -124,7 +130,7 @@ contact:
 
 Escribí mi primer programa hace unos 18 años y convertí esa pasión en mi carrera en 2012, después de una maestría en Ingeniería, con especialidad en redes y sistemas de información, en ENSEIRB-MATMECA, en Burdeos, Francia.
 
-Empecé en Burdeos desarrollando backends para apps móviles, ad tech y sistemas de big data. En 2017 me mudé a la Ciudad de México, donde me uní a una fintech que atendía a los bancos más grandes de Estados Unidos y pasé de ingeniero sénior a CTO; después ayudé a Nubank a lanzarse en México. Desde 2020 soy el CTO de CoreCare, donde construí desde cero la plataforma y el equipo de ingeniería.
+Empecé en Burdeos desarrollando backends para apps móviles, ad tech y sistemas de big data. En 2017 me mudé a la Ciudad de México, donde me uní a una fintech que atendía a los bancos más grandes de Estados Unidos y pasé de ingeniero sénior a CTO; después ayudé a Nubank a lanzarse en México. Desde 2020 soy cofundador y CTO de CoreCare, donde construí desde cero la plataforma y el equipo de ingeniería.
 
 Lo que más disfruto es convertir problemas complejos en soluciones limpias y sencillas, y formar equipos que hagan lo mismo. Mi lenguaje favorito es Elixir, y mantengo bibliotecas de código abierto para él [en GitHub](https://github.com/GRoguelon).
 
