@@ -1,7 +1,7 @@
 ---
 title: 'After ElixirConf US 2026: AI feels stalled, and Elixir has a chance to lead'
 date: 2026-12-11T06:00:00-06:00
-draft: true
+draft: false
 ai_assisted: true
 description: 'Notes from ElixirConf US 2026: the AI conversation felt flat and a bit lost. Elixir can turn that into an opportunity, with better tooling and a foundation.'
 ---
