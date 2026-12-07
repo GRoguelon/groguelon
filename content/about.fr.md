@@ -2,7 +2,7 @@
 title: À propos
 layout: about
 description: "CTO et ingénieur logiciel, plus de 13 ans à bâtir des plateformes évolutives et des équipes techniques dans la santé et la fintech. Passionné d'Elixir."
-source_hash: 750bdf33615b
+source_hash: 8db06373a59b
 machine_translated: true   # affiche un bandeau « traduit avec l'aide de l'IA » ; passez à false après relecture
 
 # Écrit pour les recruteurs et les non-ingénieurs : les résultats d'abord, la technologie ensuite.
@@ -13,7 +13,7 @@ hero:
   lead: "Je suis CTO et ingénieur logiciel, avec plus de 13 ans d'expérience. J'ai fait passer une plateforme de santé à l'échelle de millions de dossiers, conçu des API pour les plus grandes banques américaines et fait grandir des équipes techniques de quelques personnes à plusieurs dizaines, tout en gardant les mains dans le code."
   # availability: "Ouvert à de nouvelles opportunités"   # décommentez pour afficher le badge vert
   # photo: "/images/geoffrey.jpg"              # placez le fichier dans static/images/
-  # cv: "/files/geoffrey-roguelon-cv.pdf"      # placez le fichier dans static/files/
+  cv: "/files/Geoffrey_Roguelon.pdf"
 
 highlights:
   - value: "13+"

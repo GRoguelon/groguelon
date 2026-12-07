@@ -11,7 +11,7 @@ hero:
   lead: "I'm a CTO and software engineer with 13+ years of experience. I've scaled a healthcare platform to millions of records, built APIs for the largest U.S. banks, and grown engineering teams from a handful of people to dozens, while staying hands-on with the code."
   # availability: "Open to new opportunities"   # uncomment to show the green badge
   # photo: "/images/geoffrey.jpg"              # put the file in static/images/
-  # cv: "/files/geoffrey-roguelon-cv.pdf"      # put the file in static/files/
+  cv: "/files/Geoffrey_Roguelon.pdf"
 
 highlights:
   - value: "13+"
@@ -112,7 +112,11 @@ facts:
 # Hidden for now: uncomment to show the "What people say" section.
 # testimonials:
 #   - quote: "Replace with a short quote from a former manager, colleague or client."
-#     name: "Name"
+#     name: "Jorge"
+#     role: "Role, Company"
+#
+#   - quote: "Replace with a short quote from a former manager, colleague or client."
+#     name: "Alberto"
 #     role: "Role, Company"
 
 contact:
