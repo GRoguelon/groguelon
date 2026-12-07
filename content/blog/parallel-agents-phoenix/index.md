@@ -1,7 +1,7 @@
 ---
 title: 'Running several AI agents in parallel on one Phoenix project'
 date: 2026-12-09T06:00:00-06:00
-draft: true
+draft: false
 ai_assisted: true
 description: 'A few small changes that let several coding agents work on the same Elixir/Phoenix app at once: a free port for each server and a database for each agent.'
 ---

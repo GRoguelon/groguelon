@@ -1,10 +1,10 @@
 ---
 title: 'Faire tourner plusieurs agents IA en parallèle sur un même projet Phoenix'
 date: 2026-12-09T06:00:00-06:00
-draft: true
+draft: false
 ai_assisted: true
 description: 'Quelques petits changements pour que plusieurs agents travaillent en même temps sur une app Elixir/Phoenix : un port libre par serveur, une base par agent.'
-source_hash: 38ed71492080
+source_hash: 430a25012182
 machine_translated: true
 ---
 

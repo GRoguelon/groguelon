@@ -1,10 +1,10 @@
 ---
 title: 'Cómo ejecutar varios agentes de IA en paralelo en un mismo proyecto Phoenix'
 date: 2026-12-09T06:00:00-06:00
-draft: true
+draft: false
 ai_assisted: true
 description: 'Unos pequeños cambios para que varios agentes trabajen a la vez en una app Elixir/Phoenix: un puerto libre por servidor y una base de datos por agente.'
-source_hash: 38ed71492080
+source_hash: 430a25012182
 machine_translated: true
 ---
 
