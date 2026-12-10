@@ -13,7 +13,7 @@ reading_time = '{{ .Count }} min read'
 page = 'Page'
 
 lets_talk = "Let's talk"
-download_cv = 'Download my CV'
+view_cv = 'View my CV'
 portrait_of = 'Portrait of {{ . }}'
 for_example = 'For example:'
 what_i_do = 'What I do'

@@ -10,7 +10,7 @@
       <p class="hero__lead">{{ $p.hero.lead }}</p>
       <div class="actions">
         <a class="btn" href="#contact">{{ i18n "lets_talk" }}</a>
-        {{ with $p.hero.cv }}<a class="btn btn--ghost" href="{{ . | relURL }}" download="{{ path.Base . }}">{{ i18n "download_cv" }}</a>{{ end }}
+        {{ with $p.hero.cv }}<a class="btn btn--ghost" href="{{ . | relURL }}" target="_blank" rel="noopener">{{ i18n "view_cv" }}</a>{{ end }}
       </div>
       {{ with $p.hero.availability }}<p class="status"><span class="status__dot" aria-hidden="true"></span>{{ . }}</p>{{ end }}
     </div>
