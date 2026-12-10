@@ -13,13 +13,18 @@ Also checks that every UI string in i18n/<default>.toml exists in the other
 languages' files.
 
 Prints nothing and exits 0 when everything is up to date; otherwise prints a
-report and exits 1. `--hash FILE` prints the fingerprint of one file.
+report and exits 1. Exits 2 on an unsupported Python. `--hash FILE` prints the fingerprint of one file.
 """
 
 import hashlib
 import re
 import sys
-import tomllib
+
+try:
+    import tomllib
+except ModuleNotFoundError:
+    sys.stderr.write(f"translation_status.py needs Python 3.11+ (tomllib); this is {sys.version.split()[0]} at {sys.executable}.\n")
+    sys.exit(2)
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent

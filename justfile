@@ -5,6 +5,8 @@
 export CLAUDE_CONFIG_DIR := env("CLAUDE_CONFIG_DIR", home_directory() / ".config/claude/geoffrey")
 # The Claude Code binary itself (a plain `claude` on PATH may be a guard wrapper).
 claude_bin := env("CLAUDE_BIN", "/opt/homebrew/bin/claude")
+# Python 3.11+ for scripts/translation_status.py (macOS's /usr/bin/python3 is 3.9, too old for tomllib).
+python := env("PYTHON", "/opt/homebrew/bin/python3")
 
 # Show the available commands
 default:
@@ -25,7 +27,10 @@ translate *flags:
             *) echo "Unknown option: $flag (supported: --check)" >&2; exit 2 ;;
         esac
     done
-    if report="$(python3 scripts/translation_status.py)"; then
+    status_cmd="{{ python }} scripts/translation_status.py"
+    # Exit 0: up to date; 1: report printed; anything else: the script itself failed.
+    status() { local rc=0; report="$($status_cmd)" || rc=$?; if [ "$rc" -gt 1 ]; then echo "✗ $status_cmd failed (exit $rc)." >&2; exit "$rc"; fi; return "$rc"; }
+    if status; then
         echo "✓ Everything is translated."
         exit 0
     fi
@@ -35,12 +40,14 @@ translate *flags:
         exit 1
     fi
     echo "→ Asking Claude Code to translate…"
-    "{{ claude_bin }}" --print "$(cat scripts/translate.md)"$'\n\n'"$report" \
+    prompt="$(cat scripts/translate.md)"
+    prompt="${prompt//python3 scripts\/translation_status.py/$status_cmd}"
+    "{{ claude_bin }}" --print "$prompt"$'\n\n'"$report" \
         --permission-mode acceptEdits \
         --allowedTools "Read" "Write" "Edit" "Glob" "Grep" \
-            "Bash(python3 scripts/translation_status.py)" "Bash(hugo --buildDrafts --destination *)"
+            "Bash($status_cmd)" "Bash(hugo --buildDrafts --destination *)"
     echo
-    if report="$(python3 scripts/translation_status.py)"; then
+    if status; then
         echo "✓ All translations are up to date. Review them with: just serve"
     else
         echo "✗ Some items are still not translated:"
