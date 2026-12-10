@@ -15,7 +15,7 @@ defaultContentLanguageInSubdir = false
     locale = 'en-US'
     weight = 1
     [languages.en.params]
-      tagline = 'CTO & Software Engineer'
+      tagline = 'CTO & Hands-on Engineering Leader · AI & Agentic Systems · Distributed Platforms'
       description = 'CTO and software engineer. I build scalable platforms, and the engineering teams behind them.'
       linkedin = 'https://www.linkedin.com/in/geoffrey-roguelon-2857ab53/?locale=en-US'
   [languages.fr]
@@ -23,7 +23,7 @@ defaultContentLanguageInSubdir = false
     locale = 'fr-FR'
     weight = 2
     [languages.fr.params]
-      tagline = 'CTO et ingénieur logiciel'
+      tagline = 'CTO et leader technique opérationnel · IA et systèmes agentiques · Plateformes distribuées'
       description = "CTO et ingénieur logiciel. Je conçois des plateformes qui passent à l'échelle, et les équipes qui les construisent."
       linkedin = 'https://www.linkedin.com/in/geoffrey-roguelon-2857ab53/?locale=fr-FR'
   [languages.es]
@@ -31,7 +31,7 @@ defaultContentLanguageInSubdir = false
     locale = 'es-MX'
     weight = 3
     [languages.es.params]
-      tagline = 'CTO e ingeniero de software'
+      tagline = 'CTO y líder de ingeniería hands-on · IA y sistemas agénticos · Plataformas distribuidas'
       description = 'CTO e ingeniero de software. Construyo plataformas que escalan, y los equipos que las desarrollan.'
       linkedin = 'https://www.linkedin.com/in/geoffrey-roguelon-2857ab53/?locale=en-US'
 

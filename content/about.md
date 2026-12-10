@@ -1,14 +1,14 @@
 ---
 title: About me
 layout: about
-description: "CTO and software engineer with 14+ years building scalable platforms and engineering teams in healthcare and fintech. Elixir enthusiast."
+description: "CTO and software engineer with 14+ years building scalable platforms and engineering teams in healthcare and fintech, now focused on AI and agentic systems. Elixir enthusiast."
 
 # Written for recruiters and non-engineers: outcomes first, technology second.
 
 hero:
   eyebrow: "Hi, I'm Geoffrey 👋"
   headline: "I build reliable platforms, and the teams behind them."
-  lead: "I'm a CTO and software engineer with 14+ years of experience. I've scaled a healthcare platform to millions of records, built APIs for the largest U.S. banks, and grown engineering teams from a handful of people to dozens, while staying hands-on with the code."
+  lead: "I'm a CTO and software engineer with 14+ years of experience. I've scaled a healthcare platform to millions of records, built APIs for the largest U.S. banks, and grown engineering teams from a handful of people to dozens, while staying hands-on with the code. Today I focus on AI-native and agentic systems, and the reliable infrastructure they need in production."
   # availability: "Open to new opportunities"   # uncomment to show the green badge
   # photo: "/images/geoffrey.jpg"              # put the file in static/images/
   cv: "/files/Geoffrey_Roguelon.pdf"
@@ -36,16 +36,25 @@ services:
     example: "HIPAA compliance and SOC 2 certification at CoreCare; PCI DSS Level 1 and SOC 1 at Arcus."
   - title: "Connect complex systems"
     text: "I make products talk to the systems they depend on, such as banks, payment networks and health record systems, reliably and at volume."
-    example: "Integrations with health record systems, Medicaid and Medicare across U.S. states, Mastercard's bill-payment network, and 30,000+ data integrations."
+    example: "Integrations with health record systems, Medicaid and Medicare across U.S. states, Mastercard's bill-payment network, and 30,000+ biller integrations."
 
 experience:
+  - period: "2026 — Present"
+    role: "Creator"
+    company: "Ascently · Side project"
+    summary: "An AI platform I'm building on my own time, at ascently.ai."
+    achievements:
+      - "Built a document anonymization pipeline that detects and redacts personal and sensitive data before it reaches an AI model."
+      - "Built multi-provider AI conversations: switch between providers, such as Claude and OpenAI, within a single conversation."
+      - "Built an agentic platform where AI agents use tools under a permission model and act in a sandbox; now adding multi-agent orchestration, where agents spawn sub-agents as a dynamic graph."
   - period: "2020 — Present"
     role: "CTO & Co-Founder"
     company: "CoreCare · Remote"
     summary: "Healthcare software for U.S. care providers. I co-founded the company and have led engineering since day one."
     achievements:
       - "Designed and scaled the platform from scratch to millions of resident records, with real-time data accuracy."
-      - "Led the introduction of AI features and agentic workflows that automate document processing and claims preparation, on a HIPAA-compliant data foundation."
+      - "Built an AI admin console that answers questions and generates reports, plus natural-language and voice filtering of large data tables."
+      - "Built a retrieval (RAG) pipeline that feeds the most relevant context to AI workflows, and use AI-assisted development daily to ship features."
       - "Connected it to electronic health record systems, Medicaid and Medicare providers across several U.S. states."
       - "Achieved SOC 2 certification and HIPAA compliance with strong data security and audit practices."
       - "Led delivery of the resident management dashboard, improving care coordination and claims approval rates."
@@ -67,7 +76,7 @@ experience:
       - "As CTO, led a 20-engineer department building APIs that handle millions of requests per month, while keeping costs low and margins high."
       - "Architected the xChange API, built to serve the five largest U.S. banks, and met with those banks on sales engineering, compliance and customer success."
       - "As VP of Engineering, led a team of 6 and drove PCI DSS Level 1 and SOC 1 compliance."
-      - "Integrated Mastercard's bill-payment network (up to 10,000 transactions per day) and delivered over 30,000 data integrations."
+      - "Integrated Mastercard's bill-payment network (up to 10,000 transactions per day) and delivered over 30,000 biller integrations, normalized into a single format."
   - period: "2015 — 2016"
     role: "Software Engineer → Senior Software Engineer"
     company: "Ezakus & NP6 · Bordeaux, France"
@@ -86,21 +95,27 @@ experience:
       - "Built the backend APIs, admin back-offices and user engagement dashboards behind mobile apps."
 
 skills:
-  - group: "AI & Agentic Systems"
+  - group: "AI & Agents"
     plain: "Putting AI to work in real products, reliably."
-    items: ["LLM applications", "Agentic workflows", "Tool calling & MCP", "RAG & semantic search", "Claude & OpenAI APIs", "Claude Code"]
-  - group: "Engineering leadership"
-    plain: "Building teams and the way they work."
-    items: ["Hiring", "Technical direction", "Budget management", "Mentoring", "Product planning"]
-  - group: "Back-end & distributed systems"
+    items: ["LLM application design", "Agentic workflows & tool calling", "MCP", "RAG & semantic search (Elasticsearch / pgvector)", "Prompt & eval design", "Claude / OpenAI APIs", "AI-assisted development (Claude Code, Cursor)"]
+  - group: "Programming"
+    plain: "The languages I write the product in."
+    items: ["Elixir", "Zig", "Ruby", "TypeScript / JavaScript", "Clojure", "Java", "SQL"]
+  - group: "Frameworks"
     plain: "The engine of the product: fast, reliable, scalable."
-    items: ["Elixir", "Phoenix", "LiveView", "Oban", "Ruby on Rails", "TypeScript", "Clojure", "Java", "Zig", "PostgreSQL", "Elasticsearch", "CockroachDB", "Redis"]
-  - group: "Cloud & infrastructure"
+    items: ["Phoenix", "LiveView", "Ecto", "Oban", "Ruby on Rails"]
+  - group: "Data"
+    plain: "Storing and searching data at scale."
+    items: ["PostgreSQL", "Elasticsearch", "CockroachDB", "SQL Server", "Redis", "MongoDB", "Hadoop"]
+  - group: "Cloud & Infra"
     plain: "Running it all securely and cost-effectively."
-    items: ["AWS", "Google Cloud", "Terraform / OpenTofu", "Docker", "Kubernetes", "CI/CD"]
-  - group: "Security & compliance"
+    items: ["AWS", "GCP", "OpenTofu / Terraform", "Kubernetes", "Docker", "CI/CD"]
+  - group: "Compliance"
     plain: "Earning trust in regulated industries."
-    items: ["HIPAA", "SOC 2", "PCI DSS", "SOC 1"]
+    items: ["HIPAA", "SOC 2", "SOC 1", "PCI DSS"]
+  - group: "Leadership"
+    plain: "Building teams and the way they work."
+    items: ["Hiring & team building (0 → 20)", "Technical strategy", "Budget ownership", "Cross-border teams", "Product partnership"]
 
 facts:
   - label: "Education"
@@ -109,11 +124,19 @@ facts:
     value: "2008"
   - label: "Favorite stack"
     value: "Elixir, Phoenix and LiveView"
+  - label: "Languages"
+    value: "French (native), English (fluent), Spanish (fluent)"
   - label: "Open source"
     value: "github.com/GRoguelon"
     url: "https://github.com/GRoguelon"
+  - label: "zprov"
+    value: "Zig CLI that provisions macOS, Linux and Windows from one YAML file"
+    url: "https://github.com/GRoguelon/zprov"
+  - label: "Dowser"
+    value: "Elixir Elasticsearch / OpenSearch client for hybrid and vector search in RAG pipelines"
+    url: "https://github.com/GRoguelon/dowser_client"
   - label: "Hackathon"
-    value: "3 category wins with Bobby, a commute companion app (2014)"
+    value: "3 category wins with Bobby, a commute companion app (2014 – 2015)"
 
 # Hidden for now: uncomment to show the "What people say" section.
 # testimonials:
@@ -132,8 +155,8 @@ contact:
 
 I wrote my first program about 18 years ago, and turned that passion into a career in 2012 after a Master's in Engineering, specializing in networks and information systems, at ENSEIRB-MATMECA in Bordeaux, France.
 
-I started in Bordeaux building mobile backends, ad tech and big-data systems. In 2017 I moved to Mexico City, where I joined a fintech serving the largest U.S. banks and grew from senior engineer to CTO, then helped Nubank launch in Mexico. Since 2020, I've been the co-founder and CTO of CoreCare, where I built the platform and the engineering team from scratch.
+I started in Bordeaux building mobile backends, ad tech and big-data systems. In 2017 I moved to Mexico City, where I joined a fintech serving the largest U.S. banks and grew from senior engineer to CTO, then helped Nubank launch in Mexico. Since 2020, I've been the co-founder and CTO of CoreCare, where I built the platform and the engineering team from scratch. On the side, I'm building Ascently, a platform for safe, multi-provider AI conversations and sandboxed AI agents.
 
-What I enjoy most is turning complex problems into clean, simple solutions, and building teams that do the same. My language of choice is Elixir, and I maintain open-source libraries for it [on GitHub](https://github.com/GRoguelon).
+What I enjoy most is turning complex problems into clean, simple solutions, and building teams that do the same. My language of choice is Elixir: its supervision trees, lightweight processes and fault tolerance make it a natural fit for orchestrating long-running, concurrent AI agents. I maintain open-source libraries for it [on GitHub](https://github.com/GRoguelon).
 
-A fun fact: back in 2014, Bobby, a side project of mine that combined more than 50 open-data sources into a commute companion, won three categories at a hackathon.
+A fun fact: Bobby, a side project of mine from 2014 – 2015 that combined more than 50 open-data sources into a commute companion, won three categories at a hackathon.
